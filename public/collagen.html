@@ -24,7 +24,30 @@ footer{background:#060b15;color:#8e9daa;text-align:center;padding:38px 20px 45px
 @media(max-width:900px){.science-grid{grid-template-columns:1fr;gap:32px}.science-copy{order:0}.science .art-frame{order:1;max-width:650px;margin:auto}.sources-grid{grid-template-columns:1fr 1fr}.steps{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:600px){header{min-height:64px;padding:13px 17px}.wordmark{font-size:18px}.wordmark small{font-size:8px}nav{gap:10px;font-size:10px;letter-spacing:.06em}nav a:last-child{display:none}.preview{font-size:9px;letter-spacing:.08em}.hero img{width:100%;height:auto;min-height:270px;object-fit:cover;object-position:47% center}.hero .number{display:none}.intro,.science,.matrix,.sources{padding:60px 0}.intro .lead{font-size:16px}.tissue-list{gap:14px}.tissue span{font-size:12px}.tissue b{font-size:11px}.matrix-art{overflow-x:auto;-webkit-overflow-scrolling:touch}.matrix-art img{max-width:none;min-width:740px;width:740px}.steps{grid-template-columns:1fr 1fr;gap:9px}.step{padding:13px;min-height:115px}.sources-grid{grid-template-columns:1fr 1fr;gap:10px}.source-card{padding:15px}.source-card h3{font-size:17px}.source-card p{font-size:12px}.summary{display:block}.pill{display:inline-block;margin-top:25px}.mobile-hint{display:block!important;text-align:center;color:#a5b9ca;font-size:11px;letter-spacing:.05em;margin:12px auto 0}}
 </style>
-</head>
+<style id="atlas-deep-dive-style">
+.atlas-deep{padding:72px 0;background:linear-gradient(155deg,#091426,#13243c);border-top:1px solid rgba(210,226,244,.19);border-bottom:1px solid rgba(210,226,244,.19)}
+.atlas-deep-inner{max-width:1160px;margin:0 auto;padding:0 24px}
+.atlas-kicker{font-size:11px;letter-spacing:.24em;text-transform:uppercase;color:#b6c9d9;font-weight:700}
+.atlas-deep h2{font-size:clamp(32px,5vw,58px);line-height:1.1;letter-spacing:-.045em;margin:14px 0 20px;color:#f3f7fb}
+.atlas-deep .intro{color:#cbd6e0;max-width:780px;font-size:17px;line-height:1.65}
+.atlas-facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:28px 0 35px}
+.atlas-fact{border:1px solid rgba(218,231,242,.18);padding:23px 18px;background:rgba(255,255,255,.035)}
+.atlas-fact strong{display:block;color:#f5f7fa;font-size:27px;letter-spacing:-.04em}
+.atlas-fact span{display:block;color:#bdcbd8;font-size:12px;margin-top:7px;letter-spacing:.04em}
+.atlas-accordion{border-top:1px solid rgba(218,231,242,.23)}
+.atlas-accordion details{border-bottom:1px solid rgba(218,231,242,.23);padding:0}
+.atlas-accordion summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:20px;padding:23px 4px;color:#f4f7fa;font-size:18px;font-weight:700}
+.atlas-accordion summary::-webkit-details-marker{display:none}
+.atlas-accordion summary:after{content:"+";font-size:26px;color:#c5d2dd;font-weight:400}
+.atlas-accordion details[open] summary:after{content:"−"}
+.atlas-panel{padding:0 4px 25px;color:#c8d5df;font-size:15px;line-height:1.75}
+.atlas-panel p{color:inherit;max-width:850px}
+.atlas-panel ul{padding-left:20px}
+.atlas-panel li{margin:9px 0}
+.atlas-panel strong{color:#fff}
+.atlas-warning{font-size:12px;color:#acbfce;margin-top:24px;line-height:1.6}
+@media(max-width:650px){.atlas-deep{padding:48px 0}.atlas-facts{grid-template-columns:1fr;gap:8px}.atlas-accordion summary{font-size:16px}}
+</style></head>
 <body>
 <div class="preview">Atlas Infusions design review • Checkout disabled • Main domain unchanged</div>
 <header><a class="wordmark" href="/" aria-label="Atlas Infusions homepage" style="text-decoration:none;color:inherit">ATLAS<small>INFUSIONS</small></a><nav aria-label="Page sections"><a href="#structure">Anatomy</a><a href="#matrix">Collagen matrix</a><a href="#formula">The formula</a></nav></header>
@@ -47,5 +70,16 @@ footer{background:#060b15;color:#8e9daa;text-align:center;padding:38px 20px 45px
 <div class="sources-grid"><div class="source-card"><small>01 / SOURCE</small><h3>Bovine collagen</h3><p>A collagen-rich protein source used in the formula.</p></div><div class="source-card"><small>02 / SOURCE</small><h3>Marine collagen</h3><p>A second collagen source contributing to the blend.</p></div><div class="source-card"><small>03 / SOURCE</small><h3>Avian collagen</h3><p>Included as part of the multi-source profile.</p></div><div class="source-card"><small>04 / SOURCE</small><h3>Eggshell membrane</h3><p>A naturally collagen-containing membrane material.</p></div></div>
 <div class="summary"><p>Contains collagen types I, II, III, V and X within the multi-source formula. Vitamin C contributes to normal collagen formation for the normal function of skin, bones and cartilage, among other tissues. Product-specific claims and quantitative ingredient information must match the verified label.</p><a class="pill" href="#matrix">Explore the fibre matrix ↑</a></div>
 </div></section>
-</main><footer><strong>ATLAS INFUSIONS</strong>Function first. Beauty is a consequence.<div style="margin-top:12px;letter-spacing:.03em">Private design preview · Content and illustrations require approval before publication</div></footer>
+<section class="atlas-deep" id="collagen-deep-dive"><div class="atlas-deep-inner">
+<div class="atlas-kicker">ATLAS INTELLIGENCE / FULL-SPECTRUM COLLAGEN</div><h2>Explore the formula.<br>Understand the structure.</h2>
+<p class="intro">The essentials first, with the deeper science available when you want it. Explore sources, collagen types, connective-tissue biology and how the product fits a daily routine.</p>
+<div class="atlas-facts"><div class="atlas-fact"><strong>4 sources</strong><span>Bovine · marine · avian · eggshell membrane</span></div><div class="atlas-fact"><strong>5 types</strong><span>I · II · III · V · X</span></div><div class="atlas-fact"><strong>500 g</strong><span>Pack format</span></div></div>
+<div class="atlas-accordion">
+<details><summary>Quick summary — what is collagen?</summary><div class="atlas-panel"><p>Collagen is a structural protein found in skin, tendons, ligaments, bones and cartilage. Different collagen types are distributed across different tissues. Consuming collagen provides amino acids and peptides; it does not mean the supplement's collagen is deposited directly into a specific joint or tendon.</p></div></details>
+<details><summary>Four sources and five collagen types</summary><div class="atlas-panel"><p>Atlas combines bovine, marine, avian and eggshell-membrane ingredients, with collagen types I, II, III, V and X represented in the multi-source blend. Different source materials contribute different collagen profiles. The exact quantities of each source should be read from the approved finished-product specification rather than inferred from this overview.</p></div></details>
+<details><summary>From triple helix to tendon</summary><div class="atlas-panel"><p>Three collagen chains form a triple helix. Collagen molecules assemble into fibrils, which group into fibres and larger structures. In tendons, the orientation of these structures is important to how force is transferred from muscle to bone.</p><p><a href="#matrix">Explore the collagen fibre illustration</a></p></div></details>
+<details><summary>Vitamin C, biotin and hyaluronic acid</summary><div class="atlas-panel"><p>Vitamin C contributes to normal collagen formation for the normal function of skin, bones and cartilage. Biotin contributes to the maintenance of normal skin. Hyaluronic acid is a component found naturally in connective tissues; claims about supplementation must not be confused with its established biological presence.</p></div></details>
+<details><summary>Ingredient quantities and daily values</summary><div class="atlas-panel"><p>The formula includes collagen sources, vitamin C, biotin and hyaluronic acid. Exact per-serving amounts and nutrient reference values should be displayed only when matched to the confirmed product label and finished-product specification. This preview does not invent missing figures.</p></div></details>
+<details><summary>Using the product and FAQs</summary><div class="atlas-panel"><p>Follow the serving and preparation directions printed on the current pouch. This is a food supplement, not a substitute for a varied diet. Check the label for allergens, particularly fish and egg-derived ingredients, before use.</p></div></details>
+</div><p class="atlas-warning">Design preview. Full label quantities and final claim wording require product-label verification before checkout is enabled.</p></div></section></main><footer><strong>ATLAS INFUSIONS</strong>Function first. Beauty is a consequence.<div style="margin-top:12px;letter-spacing:.03em">Private design preview · Content and illustrations require approval before publication</div></footer>
 </body></html>
