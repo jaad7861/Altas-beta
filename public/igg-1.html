@@ -149,6 +149,33 @@ body{background:var(--o-bg)} .brandmark{display:none} .brand{font-family:Arial,s
   .o-origins-photo-tile b{display:block;text-transform:uppercase;font-size:10px;letter-spacing:.09em;color:#edf4f9}
   .o-origins-photo-tile span{display:block;margin-top:5px;color:#a8bdcc;font-size:10px}
 }
+</style><style>
+/* IGG-1 Origins power duo: visual continuity with Atlas Anatomy collagen chapter */
+.o-power-duo{position:relative;overflow:hidden;margin-top:25px;background:#061522;border:1px solid #50657a;border-radius:11px;isolation:isolate;min-height:0;}
+.o-power-duo-photo{width:100%;height:auto;aspect-ratio:1600/842;object-fit:contain;display:block;}
+.o-power-duo:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(4,14,25,.45),transparent 38%);pointer-events:none;z-index:1}
+.o-power-duo-caption{position:absolute;left:34%;width:32%;top:13%;z-index:2;text-align:center;color:#f1f5f9;text-shadow:0 2px 20px #04111d;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.o-power-duo-kicker{color:#9fb5c5;letter-spacing:.23em;font-size:10px;font-weight:700;margin-bottom:16px;text-transform:uppercase}
+.o-power-duo-caption h2{font-size:clamp(24px,2.8vw,41px);line-height:1.13;letter-spacing:-.035em;font-weight:450;margin:0;max-width:450px;}
+.o-power-duo-caption h2 strong{font-weight:700;color:#e4edf4;}
+.o-power-duo-caption p{margin:15px 0 0;font-size:12px;letter-spacing:.035em;color:#bdccda;}
+.o-power-mobile-portraits{display:none}
+@media(max-width:980px){
+.o-power-duo-caption{top:10%;left:33%;width:34%}.o-power-duo-caption h2{font-size:clamp(22px,3.2vw,34px)}.o-power-duo-kicker{font-size:9px;margin-bottom:10px}.o-power-duo-caption p{font-size:10px;margin-top:10px}
+}
+@media(max-width:700px){
+.o-power-duo{margin-top:18px;border-radius:8px}
+.o-power-duo-photo{display:none}
+.o-power-mobile-portraits{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));height:305px;gap:0;background:#061522}
+.o-power-mobile-portrait{display:block;background-image:url('/assets/igg-origins-duo.jpg');background-repeat:no-repeat;background-size:auto 305px;min-width:0}
+.o-power-mobile-portrait.male{background-position:3% center}
+.o-power-mobile-portrait.female{background-position:97% center}
+.o-power-duo-caption{position:relative;inset:auto;width:100%;padding:20px 18px 23px;background:#0b2034;border-top:1px solid #435d72;}
+.o-power-duo:after{inset:0 0 auto;height:305px;background:linear-gradient(0deg,rgba(4,14,25,.22),transparent 40%)}
+.o-power-duo-kicker{font-size:10px;margin-bottom:10px}
+.o-power-duo-caption h2{font-size:clamp(28px,7vw,39px)}
+.o-power-duo-caption p{font-size:12px;margin-top:12px}
+}
 </style></head><body><div class="noticetop">DESIGN REVIEW ONLY · NO PAYMENTS OR ORDERS CAN BE TAKEN ON THIS PREVIEW</div><header><div class="bar"><a class="brand" href="/"><span class="brandmark">A</span>ATLAS INFUSIONS</a><nav class="topnav"><a href="/#range">Shop</a><a href="/#approach">The Atlas approach</a><a href="/#science">Learn</a><a href="/#house">House of Atlas</a><a href="/help.html">Help</a></nav><details class="navmobile"><summary>MENU</summary><nav><a href="/#range">Shop</a><a href="/#approach">The Atlas approach</a><a href="/#science">Learn</a><a href="/#house">House of Atlas</a><a href="/help.html">Help</a></nav></details><span class="preview">Private design preview</span></div></header>
 <main class="origin-main">
 <section class="productHero" id="product"><div class="o-wrap">
@@ -163,13 +190,23 @@ body{background:var(--o-bg)} .brandmark{display:none} .brand{font-family:Arial,s
 <div><div class="eyebrow">01 / THE FORMULA</div><h2 class="o-headline">Two ingredients.<br>One sachet.</h2><p class="o-copy">IGG-1 combines a concentrated bovine colostrum ingredient with high-MGO Manuka honey in a convenient 10 g sachet. Ingredient specifications describe the formula, not guaranteed clinical outcomes.</p></div>
 <div class="o-facts"><div><b>Each sachet</b><span>10 g total</span></div><div><b>Bovine colostrum</b><span>5 g; approximately 60% IgG specification</span></div><div><b>Manuka honey</b><span>5 g; 550 MGO grade</span></div><div><b>Pack contents</b><span>15 sachets; 150 g nominal total</span></div><div><b>Allergen</b><span>Milk-derived colostrum. Check final packaging for full warnings and directions.</span></div></div>
 </div></section>
-<section class="o-origins" id="origins"><div class="o-wrap"><div class="eyebrow">02 / IGG-1 ORIGINS</div><h2 class="o-headline">A thousand civilisations.<br>Forged into one.</h2><p class="o-copy">An editorial progression through human movement, rendered as restrained silhouettes rather than a crowded photographic collage. Full figures are kept inside the artwork at every screen width.</p>
-<div class="o-origin-photograph">
-<figure class="o-origins-wide"><img src="/assets/igg-origins-approved.webp" width="1160" height="385" loading="lazy" decoding="async" alt="Original approved Atlas Origins photographic lineup: prehistoric spear carrier, classical discus athlete, modern runner and female javelin thrower, all fully visible against a midnight blue background"><figcaption>From ancestral movement to modern precision</figcaption></figure>
-<div class="o-origins-mobile-photos" role="group" aria-label="Four eras from the original approved Atlas Origins photograph"><figure class="o-origins-photo-tile"><div role="img" aria-label="Origins historical athlete from original Atlas Origins photograph" class="o-origins-photo-crop" style="--crop-x:0%"></div><figcaption><b>Origins</b><span>Survival and endurance</span></figcaption></figure><figure class="o-origins-photo-tile"><div role="img" aria-label="Antiquity historical athlete from original Atlas Origins photograph" class="o-origins-photo-crop" style="--crop-x:33.333%"></div><figcaption><b>Antiquity</b><span>Training and discipline</span></figcaption></figure><figure class="o-origins-photo-tile"><div role="img" aria-label="Adaptation historical athlete from original Atlas Origins photograph" class="o-origins-photo-crop" style="--crop-x:66.667%"></div><figcaption><b>Adaptation</b><span>Speed and resilience</span></figcaption></figure><figure class="o-origins-photo-tile"><div role="img" aria-label="Today historical athlete from original Atlas Origins photograph" class="o-origins-photo-crop" style="--crop-x:100%"></div><figcaption><b>Today</b><span>Precision and performance</span></figcaption></figure></div>
-</div>
-<p class="o-caption">Conceptual silhouettes, not precise athletic motion studies. Origins is a brand story, not a claim that ancient people consumed this modern formula.</p>
-</div></section>
+<section class="o-origins" id="origins">
+  <div class="o-wrap">
+    <div class="eyebrow">02 / ATLAS ANATOMY — IGG-1 ORIGINS</div>
+    <div class="o-power-duo" aria-label="Origins: human physical capability">
+      <img class="o-power-duo-photo" src="/assets/igg-origins-duo.jpg" width="1600" height="842" loading="lazy" decoding="async" alt="Male and female athletes in strong starting positions, against dark midnight blue with a restrained anatomical science atmosphere">
+      <div class="o-power-mobile-portraits" role="img" aria-label="The same male and female athletes in matching powerful starting poses">
+        <span class="o-power-mobile-portrait male"></span><span class="o-power-mobile-portrait female"></span>
+      </div>
+      <div class="o-power-duo-caption">
+        <div class="o-power-duo-kicker">ATLAS / HUMAN FOUNDATIONS</div>
+        <h2>A thousand civilisations.<br><strong>Forged into one.</strong></h2>
+        <p>Different bodies. One underlying biology.</p>
+      </div>
+    </div>
+    <p class="o-caption">Atlas Anatomy creative: a male and female athlete represent human physical capability. The Origins concept does not imply the modern IGG-1 formula was used by historical civilisations or proves athletic effects.</p>
+  </div>
+</section>
 <section class="o-anatomy" id="anatomy"><div class="o-wrap">
 <div class="eyebrow">03 / ATLAS ANATOMY</div><h2 class="o-headline">Explore the anatomy.</h2><p class="o-copy">Choose a biological system. Each tab opens a dedicated anatomical or chemical illustration, explanation and evidence note.</p>
 <div class="o-tabs" role="tablist" aria-label="Interactive IGG-1 anatomy">
