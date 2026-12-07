@@ -65,6 +65,74 @@ body{background:var(--o-bg)} .brandmark{display:none} .brand{font-family:Arial,s
 .o-lineage{margin-top:24px}.o-tabs{grid-template-columns:1fr 1fr;margin-top:20px}.o-tab{padding:12px;min-height:59px;font-size:12px}
 .o-panel{padding-top:20px}.o-diagram{padding:12px}.o-researchgrid{grid-template-columns:1fr}
 }
+</style><style>
+/* Second review: compact integrated hero, visible historical figures and detailed anatomy. */
+.origin-main section.productHero{padding:18px 0 22px;background:#071222}
+.productHero .o-wrap{width:min(1240px,calc(100% - 38px));max-width:1240px;min-height:430px;display:grid;grid-template-columns:.92fr 1.08fr;gap:0;position:relative;border:1px solid #47627a;border-radius:12px;overflow:hidden;background:linear-gradient(110deg,#12283b,#0b1b2e 60%,#152d43);box-shadow:0 20px 70px rgba(0,0,0,.19)}
+.productHero .o-wrap>div:not(.o-pouch){grid-column:1;grid-row:1;z-index:2;padding:35px 38px;display:flex;flex-direction:column;justify-content:center}
+.productHero .o-pouch{grid-column:2;grid-row:1;order:2;max-width:unset;width:100%;height:430px;margin:0;overflow:hidden;border:0;border-left:1px solid #34495d;background:#17283a;position:relative}
+.productHero .o-pouch::after{content:none}
+.productHero .o-pouch img{height:100%;width:100%;display:block;aspect-ratio:auto;object-fit:contain;object-position:center center}
+.productHero .o-name{font-size:clamp(68px,7vw,108px);margin:15px 0 0}
+.productHero .o-name span{font-size:clamp(31px,3.6vw,48px);margin:2px 0 9px}
+.productHero .o-statement{font-size:clamp(21px,2vw,27px);line-height:1.24;margin:8px 0 9px}
+.productHero .o-copy{font-size:13px;margin:7px 0 0;max-width:450px}
+.productHero .o-buttons{margin:20px 0 16px}
+.productHero .o-button{padding:11px 14px}
+.productHero .o-kpis{margin-top:15px;padding-top:13px}
+.o-historygallery{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:0;margin:36px 0 0;border:1px solid #3c566c;border-radius:10px;overflow:hidden;background:radial-gradient(ellipse at 50% 100%,#253d53 0%,#112438 62%,#071626 100%)}
+.o-historic-era{margin:0;min-width:0;border-right:1px solid rgba(153,183,201,.17);display:flex;flex-direction:column}
+.o-historic-era:last-child{border:0}
+.o-historic-art{min-height:0;flex:1;display:grid;align-items:end;justify-items:center;padding:17px 0 0}
+.o-historic-art svg{display:block;width:100%;max-height:330px;aspect-ratio:290/310;filter:brightness(1.35) drop-shadow(0 6px 16px rgba(202,223,234,.10));overflow:visible}
+.o-historic-era figcaption{min-height:70px;border-top:1px solid rgba(155,185,205,.25);padding:15px 15px 14px;background:#0e2135}
+.o-historic-era figcaption strong{display:block;font-size:11px;letter-spacing:.13em}
+.o-historic-era figcaption span{display:block;font-size:11px;color:#b1c4d3;margin-top:6px}
+.o-panelgrid{grid-template-columns:minmax(0,1.37fr) minmax(0,.63fr);gap:5%;align-items:start}
+.o-diagram{border-radius:10px;overflow:hidden;background:#0e2031;padding:0;box-shadow:0 14px 35px rgba(0,0,0,.18)}
+.o-diagram svg{display:block;width:100%;height:auto;min-height:0;max-height:none}
+.o-diagram figcaption{font-size:12px;line-height:1.5;padding:12px 20px 15px}
+.o-panelcopy h3{font-size:clamp(31px,2.8vw,42px)}
+.o-panelcopy p{font-size:14px}
+.o-tabs{gap:7px;border-bottom:0}
+.o-tab{border:1px solid #486278;border-bottom:3px solid #486278;min-height:76px;border-radius:7px 7px 0 0;background:#10263b;font-size:14px}
+.o-tab[aria-selected=true]{border:1px solid #8dacc2;border-bottom:3px solid #e5eef5;background:#254259}
+.o-anatomy .o-headline{margin-bottom:13px}
+@media(max-width:900px){
+.productHero .o-wrap>div:not(.o-pouch){padding:25px}
+.productHero .o-pouch{height:400px}
+.productHero .o-name{font-size:clamp(64px,8vw,86px)}
+.productHero .o-statement{font-size:23px}
+.productHero .o-copy{font-size:12px}
+.productHero .o-kpis{gap:8px}
+.o-historic-art svg{max-height:250px}
+.o-panelgrid{grid-template-columns:1.18fr .82fr;gap:22px}
+}
+@media(max-width:700px){
+.origin-main section.productHero{padding:10px 0 12px}
+.productHero .o-wrap{width:calc(100% - 24px);display:flex;flex-direction:column;min-height:0;border-radius:8px}
+.productHero .o-pouch{order:0;height:290px;min-height:0;grid-column:auto;grid-row:auto;border-left:0;border-bottom:1px solid #344c60}
+.productHero .o-pouch img{object-fit:contain;width:100%;height:100%}
+.productHero .o-wrap>div:not(.o-pouch){order:1;grid-column:auto;grid-row:auto;display:block;padding:20px 21px 21px}
+.productHero .o-name{font-size:clamp(66px,16vw,86px);margin:10px 0 0}
+.productHero .o-name span{font-size:clamp(31px,8vw,40px)}
+.productHero .o-statement{font-size:23px;margin:5px 0 8px}
+.productHero .o-copy{font-size:13px}
+.productHero .o-buttons{margin:19px 0 15px}
+.productHero .o-kpis{margin-top:14px}
+.o-historygallery{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:24px}
+.o-historic-era:nth-child(2){border-right:0}
+.o-historic-era:nth-child(-n+2){border-bottom:1px solid rgba(153,183,201,.2)}
+.o-historic-art{padding:12px 0 0}
+.o-historic-art svg{width:100%;max-height:260px}
+.o-historic-era figcaption{min-height:69px;padding:12px 9px}
+.o-historic-era figcaption strong{font-size:10px}
+.o-historic-era figcaption span{font-size:10px}
+.o-panelgrid{grid-template-columns:1fr}
+.o-diagram figcaption{padding:10px 12px 14px}
+.o-tabs{gap:5px}
+.o-tab{min-height:66px;font-size:12px;padding:10px}
+}
 </style></head><body><div class="noticetop">DESIGN REVIEW ONLY · NO PAYMENTS OR ORDERS CAN BE TAKEN ON THIS PREVIEW</div><header><div class="bar"><a class="brand" href="/"><span class="brandmark">A</span>ATLAS INFUSIONS</a><nav class="topnav"><a href="/#range">Shop</a><a href="/#approach">The Atlas approach</a><a href="/#science">Learn</a><a href="/#house">House of Atlas</a><a href="/help.html">Help</a></nav><details class="navmobile"><summary>MENU</summary><nav><a href="/#range">Shop</a><a href="/#approach">The Atlas approach</a><a href="/#science">Learn</a><a href="/#house">House of Atlas</a><a href="/help.html">Help</a></nav></details><span class="preview">Private design preview</span></div></header>
 <main class="origin-main">
 <section class="productHero" id="product"><div class="o-wrap">
@@ -80,10 +148,10 @@ body{background:var(--o-bg)} .brandmark{display:none} .brand{font-family:Arial,s
 <div class="o-facts"><div><b>Each sachet</b><span>10 g total</span></div><div><b>Bovine colostrum</b><span>5 g; approximately 60% IgG specification</span></div><div><b>Manuka honey</b><span>5 g; 550 MGO grade</span></div><div><b>Pack contents</b><span>15 sachets; 150 g nominal total</span></div><div><b>Allergen</b><span>Milk-derived colostrum. Check final packaging for full warnings and directions.</span></div></div>
 </div></section>
 <section class="o-origins" id="origins"><div class="o-wrap"><div class="eyebrow">02 / IGG-1 ORIGINS</div><h2 class="o-headline">A thousand civilisations.<br>One human foundation.</h2><p class="o-copy">An editorial progression through human movement, rendered as restrained silhouettes rather than a crowded photographic collage. Full figures are kept inside the artwork at every screen width.</p>
-<div class="o-lineage"><svg viewBox="0 0 1160 310" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Uncropped sequence of four shadowy human silhouettes: ancient walker carrying an upright spear, classical discus athlete standing, modern runner and a javelin athlete holding a spear aligned above shoulder level.">
-<defs><linearGradient id="sil" x1="0" x2=".3" y1="0" y2="1"><stop stop-color="#c4d3db" stop-opacity=".69"/><stop offset="1" stop-color="#677d8f" stop-opacity=".55"/></linearGradient></defs>
+<div class="o-historygallery" role="group" aria-label="Four clearly visible historical human silhouettes: prehistoric hunter with spear, classical athlete with discus, modern runner, modern javelin athlete."><figure class="o-historic-era"><div class="o-historic-art"><svg viewBox="0 0 290 310" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ORIGINS human movement silhouette">
+<defs><linearGradient id="sil-0" x1="0" x2=".3" y1="0" y2="1"><stop stop-color="#c4d3db" stop-opacity=".69"/><stop offset="1" stop-color="#677d8f" stop-opacity=".55"/></linearGradient></defs>
 <path d="M28 282H1132" stroke="#5d7184" stroke-opacity=".55"/><g stroke="#829bae" stroke-opacity=".18"><path d="M290 24V284M580 24V284M870 24V284"/></g>
-<g fill="none" stroke="url(#sil)" stroke-width="17" stroke-linejoin="round" stroke-linecap="round">
+<g fill="none" stroke="url(#sil-0)" stroke-width="17" stroke-linejoin="round" stroke-linecap="round">
 <path d="M144 105L145 186L120 239L106 277M145 186L174 230L192 277M145 117L115 164L111 179M147 119L189 157L205 167"/>
 <path d="M427 105L432 184L411 240L389 277M432 184L452 240L476 277M427 119L394 153L386 184M434 119L467 155L473 195"/>
 <path d="M707 113L680 175L643 230L618 277M681 175L741 213L774 277M704 122L662 146L640 185M713 127L751 146L763 174"/>
@@ -92,8 +160,43 @@ body{background:var(--o-bg)} .brandmark{display:none} .brand{font-family:Arial,s
 <g fill="#9aafbd" fill-opacity=".7"><circle cx="146" cy="82" r="21"/><circle cx="428" cy="82" r="21"/><circle cx="719" cy="89" r="20"/><circle cx="1015" cy="81" r="21"/></g>
 <g stroke="#b9cad6" stroke-width="3" fill="none"><path d="M206 21V277"/><ellipse cx="476" cy="201" rx="17" ry="7" transform="rotate(-18 476 201)"/><path d="M880 96H1012"/></g>
 <g fill="#a6b8c5"><path d="M201 21L206 5L211 21Z"/><path d="M877 96L891 92L891 100Z"/></g>
-</svg><div class="o-eras"><div><b>Origins</b><span>Survival and endurance</span></div><div><b>Antiquity</b><span>Training and discipline</span></div><div><b>Adaptation</b><span>Speed and resilience</span></div><div><b>Today</b><span>Precision and performance</span></div></div></div>
-<p class="o-caption">Conceptual silhouettes, not precise athletic motion studies. Origins is a brand story, not a claim that ancient people consumed this modern formula.</p>
+</svg></div><figcaption><strong>ORIGINS</strong><span>Survival and endurance</span></figcaption></figure><figure class="o-historic-era"><div class="o-historic-art"><svg viewBox="290 0 290 310" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ANTIQUITY human movement silhouette">
+<defs><linearGradient id="sil-1" x1="0" x2=".3" y1="0" y2="1"><stop stop-color="#c4d3db" stop-opacity=".69"/><stop offset="1" stop-color="#677d8f" stop-opacity=".55"/></linearGradient></defs>
+<path d="M28 282H1132" stroke="#5d7184" stroke-opacity=".55"/><g stroke="#829bae" stroke-opacity=".18"><path d="M290 24V284M580 24V284M870 24V284"/></g>
+<g fill="none" stroke="url(#sil-1)" stroke-width="17" stroke-linejoin="round" stroke-linecap="round">
+<path d="M144 105L145 186L120 239L106 277M145 186L174 230L192 277M145 117L115 164L111 179M147 119L189 157L205 167"/>
+<path d="M427 105L432 184L411 240L389 277M432 184L452 240L476 277M427 119L394 153L386 184M434 119L467 155L473 195"/>
+<path d="M707 113L680 175L643 230L618 277M681 175L741 213L774 277M704 122L662 146L640 185M713 127L751 146L763 174"/>
+<path d="M1006 105L1012 185L992 230L978 277M1012 185L1048 235L1073 277M1006 123L957 108L922 97M1024 122L1042 156L1056 173"/>
+</g>
+<g fill="#9aafbd" fill-opacity=".7"><circle cx="146" cy="82" r="21"/><circle cx="428" cy="82" r="21"/><circle cx="719" cy="89" r="20"/><circle cx="1015" cy="81" r="21"/></g>
+<g stroke="#b9cad6" stroke-width="3" fill="none"><path d="M206 21V277"/><ellipse cx="476" cy="201" rx="17" ry="7" transform="rotate(-18 476 201)"/><path d="M880 96H1012"/></g>
+<g fill="#a6b8c5"><path d="M201 21L206 5L211 21Z"/><path d="M877 96L891 92L891 100Z"/></g>
+</svg></div><figcaption><strong>ANTIQUITY</strong><span>Training and discipline</span></figcaption></figure><figure class="o-historic-era"><div class="o-historic-art"><svg viewBox="580 0 290 310" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="ADAPTATION human movement silhouette">
+<defs><linearGradient id="sil-2" x1="0" x2=".3" y1="0" y2="1"><stop stop-color="#c4d3db" stop-opacity=".69"/><stop offset="1" stop-color="#677d8f" stop-opacity=".55"/></linearGradient></defs>
+<path d="M28 282H1132" stroke="#5d7184" stroke-opacity=".55"/><g stroke="#829bae" stroke-opacity=".18"><path d="M290 24V284M580 24V284M870 24V284"/></g>
+<g fill="none" stroke="url(#sil-2)" stroke-width="17" stroke-linejoin="round" stroke-linecap="round">
+<path d="M144 105L145 186L120 239L106 277M145 186L174 230L192 277M145 117L115 164L111 179M147 119L189 157L205 167"/>
+<path d="M427 105L432 184L411 240L389 277M432 184L452 240L476 277M427 119L394 153L386 184M434 119L467 155L473 195"/>
+<path d="M707 113L680 175L643 230L618 277M681 175L741 213L774 277M704 122L662 146L640 185M713 127L751 146L763 174"/>
+<path d="M1006 105L1012 185L992 230L978 277M1012 185L1048 235L1073 277M1006 123L957 108L922 97M1024 122L1042 156L1056 173"/>
+</g>
+<g fill="#9aafbd" fill-opacity=".7"><circle cx="146" cy="82" r="21"/><circle cx="428" cy="82" r="21"/><circle cx="719" cy="89" r="20"/><circle cx="1015" cy="81" r="21"/></g>
+<g stroke="#b9cad6" stroke-width="3" fill="none"><path d="M206 21V277"/><ellipse cx="476" cy="201" rx="17" ry="7" transform="rotate(-18 476 201)"/><path d="M880 96H1012"/></g>
+<g fill="#a6b8c5"><path d="M201 21L206 5L211 21Z"/><path d="M877 96L891 92L891 100Z"/></g>
+</svg></div><figcaption><strong>ADAPTATION</strong><span>Speed and resilience</span></figcaption></figure><figure class="o-historic-era"><div class="o-historic-art"><svg viewBox="870 0 290 310" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="TODAY human movement silhouette">
+<defs><linearGradient id="sil-3" x1="0" x2=".3" y1="0" y2="1"><stop stop-color="#c4d3db" stop-opacity=".69"/><stop offset="1" stop-color="#677d8f" stop-opacity=".55"/></linearGradient></defs>
+<path d="M28 282H1132" stroke="#5d7184" stroke-opacity=".55"/><g stroke="#829bae" stroke-opacity=".18"><path d="M290 24V284M580 24V284M870 24V284"/></g>
+<g fill="none" stroke="url(#sil-3)" stroke-width="17" stroke-linejoin="round" stroke-linecap="round">
+<path d="M144 105L145 186L120 239L106 277M145 186L174 230L192 277M145 117L115 164L111 179M147 119L189 157L205 167"/>
+<path d="M427 105L432 184L411 240L389 277M432 184L452 240L476 277M427 119L394 153L386 184M434 119L467 155L473 195"/>
+<path d="M707 113L680 175L643 230L618 277M681 175L741 213L774 277M704 122L662 146L640 185M713 127L751 146L763 174"/>
+<path d="M1006 105L1012 185L992 230L978 277M1012 185L1048 235L1073 277M1006 123L957 108L922 97M1024 122L1042 156L1056 173"/>
+</g>
+<g fill="#9aafbd" fill-opacity=".7"><circle cx="146" cy="82" r="21"/><circle cx="428" cy="82" r="21"/><circle cx="719" cy="89" r="20"/><circle cx="1015" cy="81" r="21"/></g>
+<g stroke="#b9cad6" stroke-width="3" fill="none"><path d="M206 21V277"/><ellipse cx="476" cy="201" rx="17" ry="7" transform="rotate(-18 476 201)"/><path d="M880 96H1012"/></g>
+<g fill="#a6b8c5"><path d="M201 21L206 5L211 21Z"/><path d="M877 96L891 92L891 100Z"/></g>
+</svg></div><figcaption><strong>TODAY</strong><span>Precision and performance</span></figcaption></figure></div><p class="o-caption">Conceptual silhouettes, not precise athletic motion studies. Origins is a brand story, not a claim that ancient people consumed this modern formula.</p>
 </div></section>
 <section class="o-anatomy" id="anatomy"><div class="o-wrap">
 <div class="eyebrow">03 / INTERACTIVE ANATOMY</div><h2 class="o-headline">Explore the anatomy.</h2><p class="o-copy">Choose a biological system. Each tab opens a dedicated anatomical or chemical illustration, explanation and evidence note.</p>
@@ -104,38 +207,162 @@ body{background:var(--o-bg)} .brandmark{display:none} .brand{font-family:Arial,s
 <button class="o-tab" id="tab-manuka" role="tab" aria-controls="panel-manuka" aria-selected="false" tabindex="-1" data-tab="manuka"><span>04 / CHEMISTRY</span>Manuka MGO</button>
 </div>
 <article class="o-panel" role="tabpanel" id="panel-gut" aria-labelledby="tab-gut" ><div class="o-panelgrid">
-<figure class="o-diagram"><svg viewBox="0 0 580 355" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Scientific schematic illustration" style="max-height:370px"><rect x="18" y="27" width="544" height="296" rx="8" fill="#102b41" stroke="#395b70"/><g font-family="Arial,sans-serif" fill="#e1edf5" font-size="13">
-<path d="M34 131Q54 110 74 129T114 129T154 129T194 129T234 129T274 129T314 129T354 129T394 129T434 129T474 129T514 129T547 129" stroke="#91bad1" stroke-width="19" fill="none" opacity=".42"/>
-<g fill="#c3d8e5" stroke="#385b73" stroke-width="2"><rect x="38" y="178" width="44" height="80" rx="12"/><rect x="87" y="178" width="44" height="80" rx="12"/><rect x="136" y="178" width="44" height="80" rx="12"/><rect x="185" y="178" width="44" height="80" rx="12"/><rect x="234" y="178" width="44" height="80" rx="12"/><rect x="283" y="178" width="44" height="80" rx="12"/><rect x="332" y="178" width="44" height="80" rx="12"/><rect x="381" y="178" width="44" height="80" rx="12"/><rect x="430" y="178" width="44" height="80" rx="12"/><rect x="479" y="178" width="44" height="80" rx="12"/></g>
-<g fill="#5d899f"><ellipse cx="60" cy="216" rx="9" ry="13"/><ellipse cx="109" cy="216" rx="9" ry="13"/><ellipse cx="158" cy="216" rx="9" ry="13"/><ellipse cx="207" cy="216" rx="9" ry="13"/><ellipse cx="256" cy="216" rx="9" ry="13"/><ellipse cx="305" cy="216" rx="9" ry="13"/><ellipse cx="354" cy="216" rx="9" ry="13"/><ellipse cx="403" cy="216" rx="9" ry="13"/><ellipse cx="452" cy="216" rx="9" ry="13"/><ellipse cx="501" cy="216" rx="9" ry="13"/></g>
-<path d="M39 180Q60 145 81 180M88 180Q109 144 130 180M137 180Q158 143 179 180M186 180Q207 144 228 180M235 180Q256 144 277 180M284 180Q305 143 326 180M333 180Q354 142 375 180M382 180Q403 141 424 180M431 180Q452 144 473 180M480 180Q502 144 522 180" stroke="#abc8d8" stroke-width="5" fill="none"/>
-<g fill="#d6b396"><circle cx="94" cy="92" r="6"/><circle cx="153" cy="103" r="4"/><circle cx="347" cy="93" r="7"/></g>
-<g stroke="#d7e6ee" stroke-width="1.5"><path d="M165 88L210 56H321M279 180L347 145H480M290 274L339 287H500"/></g>
-<text x="327" y="58">Intestinal lumen</text><text x="409" y="142">Mucus layer</text><text x="351" y="291">Immune tissue</text><text x="40" y="306" font-size="11" fill="#aac5d6">Epithelial cells and cell junctions</text></g></svg><figcaption>Schematic gut lining with mucus, epithelium and immune tissue. Not to scale.</figcaption></figure><div class="o-panelcopy"><div class="eyebrow">ANATOMY / 01</div><h3>The intestinal barrier</h3><p>The intestinal lining is a layer of epithelial cells with mucus, junctional proteins and immune tissue below. It regulates the movement of material between the gut and internal tissues.</p><div class="o-row"><b>Barrier anatomy</b><span>Mucus, epithelial cells and tight junctions help create a controlled interface.</span></div><div class="o-row"><b>Immune interface</b><span>The gut mucosa houses immune cells that respond to substances encountered in the intestine.</span></div><div class="o-evidence">Bovine colostrum has been studied for gut permeability in humans, but findings differ by trial. No clinical effect is established for this finished IGG-1 product.</div></div></div></article>
+<figure class="o-diagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" role="img" aria-label="Detailed layered illustration of small intestinal villi, epithelial lining, mucus layer and immune tissue, with callout labels." style="width:100%;height:auto;display:block">
+<defs>
+<linearGradient id="bgx" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#16364d"/><stop offset="1" stop-color="#091a2b"/></linearGradient>
+<linearGradient id="epith" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#81485b"/><stop offset=".22" stop-color="#d37c87"/><stop offset=".52" stop-color="#f2abb0"/><stop offset=".8" stop-color="#bd6278"/><stop offset="1" stop-color="#874b61"/></linearGradient>
+<linearGradient id="villus" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#f7bdba"/><stop offset=".45" stop-color="#d48491"/><stop offset=".9" stop-color="#79495e"/></linearGradient>
+<linearGradient id="antibody" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#eff8fb"/><stop offset=".4" stop-color="#8dc4d7"/><stop offset="1" stop-color="#38738d"/></linearGradient>
+<radialGradient id="warm" cx=".3" cy=".24"><stop stop-color="#fce2a2"/><stop offset=".6" stop-color="#c49e72"/><stop offset="1" stop-color="#705842"/></radialGradient>
+<radialGradient id="sphere" cx=".34" cy=".25"><stop stop-color="#f6ecdd"/><stop offset=".42" stop-color="#bbcfd7"/><stop offset="1" stop-color="#577e95"/></radialGradient>
+<linearGradient id="glass" x1="0" x2="1"><stop stop-color="#a8bed0" stop-opacity=".01"/><stop offset=".5" stop-color="#c5d9e4" stop-opacity=".12"/><stop offset="1" stop-color="#a8bed0" stop-opacity=".01"/></linearGradient>
+<filter id="shadow"><feDropShadow dx="0" dy="12" stdDeviation="11" flood-color="#00111d" flood-opacity=".64"/></filter>
+</defs>
+<rect width="960" height="520" fill="url(#bgx)"/>
+<g stroke="#7796aa" stroke-opacity=".08" stroke-width="1"><path d="M0 0V520"/><path d="M40 0V520"/><path d="M80 0V520"/><path d="M120 0V520"/><path d="M160 0V520"/><path d="M200 0V520"/><path d="M240 0V520"/><path d="M280 0V520"/><path d="M320 0V520"/><path d="M360 0V520"/><path d="M400 0V520"/><path d="M440 0V520"/><path d="M480 0V520"/><path d="M520 0V520"/><path d="M560 0V520"/><path d="M600 0V520"/><path d="M640 0V520"/><path d="M680 0V520"/><path d="M720 0V520"/><path d="M760 0V520"/><path d="M800 0V520"/><path d="M840 0V520"/><path d="M880 0V520"/><path d="M920 0V520"/><path d="M0 0H960"/><path d="M0 40H960"/><path d="M0 80H960"/><path d="M0 120H960"/><path d="M0 160H960"/><path d="M0 200H960"/><path d="M0 240H960"/><path d="M0 280H960"/><path d="M0 320H960"/><path d="M0 360H960"/><path d="M0 400H960"/><path d="M0 440H960"/><path d="M0 480H960"/></g>
+<text x="50" y="48" fill="#cce0eb" font-family="Arial" font-size="16" letter-spacing="3">INTESTINAL BARRIER / LUMEN TO TISSUE</text>
+<rect x="38" y="365" width="884" height="93" rx="16" fill="url(#epith)" stroke="#f1b1ac" stroke-opacity=".6"/>
+<path d="M40 405Q85 378 130 400T215 402T305 401T390 400T475 399T560 402T645 401T730 401T820 398T921 403" fill="none" stroke="#713b60" stroke-width="11" opacity=".7"/>
+<g filter="url(#shadow)">
+<path d="M70 377 C61 310 59 235 80 176 Q110 93 142 176 C161 233 158 312 150 377Z" fill="url(#villus)" stroke="#f1a7ae" stroke-width="4"/>
+<path d="M110 356 C98 293 105 233 110 178" stroke="#c3d1b0" stroke-width="13" fill="none" stroke-linecap="round" opacity=".8"/>
+<path d="M98 354Q67 292 89 220Q99 192 106 186M122 354Q155 292 133 222Q123 193 115 188" stroke="#b14b68" stroke-width="5" fill="none" opacity=".84"/>
+<path d="M106 346Q71 289 86 224Q93 189 110 169Q127 190 134 224Q149 289 114 346" fill="none" stroke="#efb9bd" stroke-width="2" opacity=".8"/>
+</g><g filter="url(#shadow)">
+<path d="M188 377 C179 310 177 235 198 176 Q228 93 260 176 C279 233 276 312 268 377Z" fill="url(#villus)" stroke="#f1a7ae" stroke-width="4"/>
+<path d="M228 356 C216 293 223 233 228 178" stroke="#c3d1b0" stroke-width="13" fill="none" stroke-linecap="round" opacity=".8"/>
+<path d="M216 354Q185 292 207 220Q217 192 224 186M240 354Q273 292 251 222Q241 193 233 188" stroke="#b14b68" stroke-width="5" fill="none" opacity=".84"/>
+<path d="M224 346Q189 289 204 224Q211 189 228 169Q245 190 252 224Q267 289 232 346" fill="none" stroke="#efb9bd" stroke-width="2" opacity=".8"/>
+</g><g filter="url(#shadow)">
+<path d="M306 377 C297 310 295 235 316 176 Q346 93 378 176 C397 233 394 312 386 377Z" fill="url(#villus)" stroke="#f1a7ae" stroke-width="4"/>
+<path d="M346 356 C334 293 341 233 346 178" stroke="#c3d1b0" stroke-width="13" fill="none" stroke-linecap="round" opacity=".8"/>
+<path d="M334 354Q303 292 325 220Q335 192 342 186M358 354Q391 292 369 222Q359 193 351 188" stroke="#b14b68" stroke-width="5" fill="none" opacity=".84"/>
+<path d="M342 346Q307 289 322 224Q329 189 346 169Q363 190 370 224Q385 289 350 346" fill="none" stroke="#efb9bd" stroke-width="2" opacity=".8"/>
+</g><g filter="url(#shadow)">
+<path d="M424 377 C415 310 413 235 434 176 Q464 93 496 176 C515 233 512 312 504 377Z" fill="url(#villus)" stroke="#f1a7ae" stroke-width="4"/>
+<path d="M464 356 C452 293 459 233 464 178" stroke="#c3d1b0" stroke-width="13" fill="none" stroke-linecap="round" opacity=".8"/>
+<path d="M452 354Q421 292 443 220Q453 192 460 186M476 354Q509 292 487 222Q477 193 469 188" stroke="#b14b68" stroke-width="5" fill="none" opacity=".84"/>
+<path d="M460 346Q425 289 440 224Q447 189 464 169Q481 190 488 224Q503 289 468 346" fill="none" stroke="#efb9bd" stroke-width="2" opacity=".8"/>
+</g><g filter="url(#shadow)">
+<path d="M542 377 C533 310 531 235 552 176 Q582 93 614 176 C633 233 630 312 622 377Z" fill="url(#villus)" stroke="#f1a7ae" stroke-width="4"/>
+<path d="M582 356 C570 293 577 233 582 178" stroke="#c3d1b0" stroke-width="13" fill="none" stroke-linecap="round" opacity=".8"/>
+<path d="M570 354Q539 292 561 220Q571 192 578 186M594 354Q627 292 605 222Q595 193 587 188" stroke="#b14b68" stroke-width="5" fill="none" opacity=".84"/>
+<path d="M578 346Q543 289 558 224Q565 189 582 169Q599 190 606 224Q621 289 586 346" fill="none" stroke="#efb9bd" stroke-width="2" opacity=".8"/>
+</g><g filter="url(#shadow)">
+<path d="M660 377 C651 310 649 235 670 176 Q700 93 732 176 C751 233 748 312 740 377Z" fill="url(#villus)" stroke="#f1a7ae" stroke-width="4"/>
+<path d="M700 356 C688 293 695 233 700 178" stroke="#c3d1b0" stroke-width="13" fill="none" stroke-linecap="round" opacity=".8"/>
+<path d="M688 354Q657 292 679 220Q689 192 696 186M712 354Q745 292 723 222Q713 193 705 188" stroke="#b14b68" stroke-width="5" fill="none" opacity=".84"/>
+<path d="M696 346Q661 289 676 224Q683 189 700 169Q717 190 724 224Q739 289 704 346" fill="none" stroke="#efb9bd" stroke-width="2" opacity=".8"/>
+</g><g filter="url(#shadow)">
+<path d="M778 377 C769 310 767 235 788 176 Q818 93 850 176 C869 233 866 312 858 377Z" fill="url(#villus)" stroke="#f1a7ae" stroke-width="4"/>
+<path d="M818 356 C806 293 813 233 818 178" stroke="#c3d1b0" stroke-width="13" fill="none" stroke-linecap="round" opacity=".8"/>
+<path d="M806 354Q775 292 797 220Q807 192 814 186M830 354Q863 292 841 222Q831 193 823 188" stroke="#b14b68" stroke-width="5" fill="none" opacity=".84"/>
+<path d="M814 346Q779 289 794 224Q801 189 818 169Q835 190 842 224Q857 289 822 346" fill="none" stroke="#efb9bd" stroke-width="2" opacity=".8"/>
+</g>
+<path d="M36 162Q85 143 145 154T259 156T376 156T494 156T609 156T724 156T842 156T922 164" fill="none" stroke="#abd9e1" stroke-width="15" opacity=".18"/>
+<circle cx="65" cy="83" r="3" fill="#ccb18d" opacity=".73"/><circle cx="118" cy="102" r="5" fill="#7faabc" opacity=".73"/><circle cx="171" cy="121" r="7" fill="#7faabc" opacity=".73"/><circle cx="224" cy="140" r="3" fill="#7faabc" opacity=".73"/><circle cx="277" cy="100" r="5" fill="#ccb18d" opacity=".73"/><circle cx="330" cy="119" r="7" fill="#7faabc" opacity=".73"/><circle cx="383" cy="138" r="3" fill="#7faabc" opacity=".73"/><circle cx="436" cy="98" r="5" fill="#7faabc" opacity=".73"/><circle cx="489" cy="117" r="7" fill="#ccb18d" opacity=".73"/><circle cx="542" cy="136" r="3" fill="#7faabc" opacity=".73"/><circle cx="595" cy="96" r="5" fill="#7faabc" opacity=".73"/><circle cx="648" cy="115" r="7" fill="#7faabc" opacity=".73"/><circle cx="701" cy="134" r="3" fill="#ccb18d" opacity=".73"/><circle cx="754" cy="94" r="5" fill="#7faabc" opacity=".73"/>
+<path d="M46 462H914" stroke="#f5bcc0" stroke-width="1" opacity=".4"/>
+<text x="52" y="495" fill="#b5c7d3" font-family="Arial" font-size="16">Lamina propria: vessels, structural tissue and immune cells beneath epithelium</text>
+<polyline points="800,97 754,112 717,200" stroke="#a3bccc" stroke-width="1.5" fill="none" stroke-opacity=".8"/><text x="805" y="89" text-anchor="start" fill="#e9f2f6" font-family="Arial,sans-serif" font-size="21" font-weight="500">Villus</text>
+<polyline points="246,111 281,127 310,203" stroke="#a3bccc" stroke-width="1.5" fill="none" stroke-opacity=".8"/><text x="55" y="116" text-anchor="start" fill="#e9f2f6" font-family="Arial,sans-serif" font-size="21" font-weight="500">Surface epithelium</text>
+<polyline points="572,68 576,105 595,157" stroke="#a3bccc" stroke-width="1.5" fill="none" stroke-opacity=".8"/><text x="544" y="59" text-anchor="start" fill="#e9f2f6" font-family="Arial,sans-serif" font-size="21" font-weight="500">Mucus environment</text>
+<polyline points="813,320 777,326 702,308" stroke="#a3bccc" stroke-width="1.5" fill="none" stroke-opacity=".8"/><text x="820" y="319" text-anchor="start" fill="#e9f2f6" font-family="Arial,sans-serif" font-size="21" font-weight="500">Lacteal</text>
+</svg><figcaption>Schematic gut lining with mucus, epithelium and immune tissue. Not to scale.</figcaption></figure><div class="o-panelcopy"><div class="eyebrow">ANATOMY / 01</div><h3>The intestinal barrier</h3><p>The intestinal lining is a layer of epithelial cells with mucus, junctional proteins and immune tissue below. It regulates the movement of material between the gut and internal tissues.</p><div class="o-row"><b>Barrier anatomy</b><span>Mucus, epithelial cells and tight junctions help create a controlled interface.</span></div><div class="o-row"><b>Immune interface</b><span>The gut mucosa houses immune cells that respond to substances encountered in the intestine.</span></div><div class="o-evidence">Bovine colostrum has been studied for gut permeability in humans, but findings differ by trial. No clinical effect is established for this finished IGG-1 product.</div></div></div></article>
 <article class="o-panel" role="tabpanel" id="panel-igg" aria-labelledby="tab-igg" hidden><div class="o-panelgrid">
-<figure class="o-diagram"><svg viewBox="0 0 580 355" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Scientific schematic illustration" style="max-height:370px"><rect x="18" y="27" width="544" height="296" rx="8" fill="#102b41" stroke="#395b70"/><g font-family="Arial,sans-serif" fill="#e1edf5" font-size="13">
-<circle cx="292" cy="177" r="128" fill="none" stroke="#57778e" stroke-dasharray="4 8"/>
-<g fill="none" stroke-linecap="round" stroke-linejoin="round"><path d="M287 290V191L205 101M287 191L370 101" stroke="#d6e5ee" stroke-width="26"/><path d="M287 290V191L245 145M287 191L326 144" stroke="#7094ac" stroke-width="8"/></g>
-<g fill="#c6ae8e"><circle cx="200" cy="96" r="15"/><circle cx="375" cy="96" r="15"/></g>
-<g fill="none" stroke="#b9d1e0" stroke-width="1.5"><path d="M203 94L148 70H45M373 96L431 70H535M287 285L347 304H536M284 188L191 230H57"/></g>
-<text x="42" y="60">Fab tip</text><text x="430" y="59">Antigen binding</text><text x="430" y="75">region</text><text x="450" y="299">Fc stem</text><text x="61" y="222">Hinge</text></g></svg><figcaption>Simplified antibody with two antigen-binding tips, hinge and Fc stem.</figcaption></figure><div class="o-panelcopy"><div class="eyebrow">ANATOMY / 02</div><h3>Immunoglobulin G</h3><p>IgG is a Y-shaped antibody whose Fab regions recognise antigens. The Fc stem can engage components of the immune system in appropriate physiological settings.</p><div class="o-row"><b>60% specification</b><span>The bovine colostrum component is specified at approximately 60% IgG by weight, not 60% of the finished sachet.</span></div><div class="o-row"><b>Oral consumption</b><span>In adults, ingested bovine IgG is mainly investigated for potential local effects within the digestive tract.</span></div><div class="o-evidence">The known biological action of antibodies does not by itself prove that this supplement prevents illness or creates systemic immunity.</div></div></div></article>
+<figure class="o-diagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" role="img" aria-label="Three-dimensional styled IgG antibody domain schematic with two Fab antigen-binding arms, flexible hinge and Fc stem." style="width:100%;height:auto;display:block">
+<defs>
+<linearGradient id="bgx" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#16364d"/><stop offset="1" stop-color="#091a2b"/></linearGradient>
+<linearGradient id="epith" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#81485b"/><stop offset=".22" stop-color="#d37c87"/><stop offset=".52" stop-color="#f2abb0"/><stop offset=".8" stop-color="#bd6278"/><stop offset="1" stop-color="#874b61"/></linearGradient>
+<linearGradient id="villus" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#f7bdba"/><stop offset=".45" stop-color="#d48491"/><stop offset=".9" stop-color="#79495e"/></linearGradient>
+<linearGradient id="antibody" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#eff8fb"/><stop offset=".4" stop-color="#8dc4d7"/><stop offset="1" stop-color="#38738d"/></linearGradient>
+<radialGradient id="warm" cx=".3" cy=".24"><stop stop-color="#fce2a2"/><stop offset=".6" stop-color="#c49e72"/><stop offset="1" stop-color="#705842"/></radialGradient>
+<radialGradient id="sphere" cx=".34" cy=".25"><stop stop-color="#f6ecdd"/><stop offset=".42" stop-color="#bbcfd7"/><stop offset="1" stop-color="#577e95"/></radialGradient>
+<linearGradient id="glass" x1="0" x2="1"><stop stop-color="#a8bed0" stop-opacity=".01"/><stop offset=".5" stop-color="#c5d9e4" stop-opacity=".12"/><stop offset="1" stop-color="#a8bed0" stop-opacity=".01"/></linearGradient>
+<filter id="shadow"><feDropShadow dx="0" dy="12" stdDeviation="11" flood-color="#00111d" flood-opacity=".64"/></filter>
+</defs>
+<rect width="960" height="520" fill="url(#bgx)"/>
+<g stroke="#7796aa" stroke-opacity=".08" stroke-width="1"><path d="M0 0V520"/><path d="M40 0V520"/><path d="M80 0V520"/><path d="M120 0V520"/><path d="M160 0V520"/><path d="M200 0V520"/><path d="M240 0V520"/><path d="M280 0V520"/><path d="M320 0V520"/><path d="M360 0V520"/><path d="M400 0V520"/><path d="M440 0V520"/><path d="M480 0V520"/><path d="M520 0V520"/><path d="M560 0V520"/><path d="M600 0V520"/><path d="M640 0V520"/><path d="M680 0V520"/><path d="M720 0V520"/><path d="M760 0V520"/><path d="M800 0V520"/><path d="M840 0V520"/><path d="M880 0V520"/><path d="M920 0V520"/><path d="M0 0H960"/><path d="M0 40H960"/><path d="M0 80H960"/><path d="M0 120H960"/><path d="M0 160H960"/><path d="M0 200H960"/><path d="M0 240H960"/><path d="M0 280H960"/><path d="M0 320H960"/><path d="M0 360H960"/><path d="M0 400H960"/><path d="M0 440H960"/><path d="M0 480H960"/></g>
+<text x="49" y="48" fill="#cce0eb" font-family="Arial" font-size="16" letter-spacing="3">IMMUNOGLOBULIN G / DOMAIN ARCHITECTURE</text>
+<circle cx="478" cy="274" r="197" fill="#1c425a" fill-opacity=".27" stroke="#648aa1" stroke-opacity=".4" stroke-dasharray="3 13"/>
+<g filter="url(#shadow)" fill="none" stroke-linecap="round" stroke-linejoin="round">
+<path d="M478 413L478 278L334 120" stroke="#214f6a" stroke-width="71"/>
+<path d="M478 278L621 120" stroke="#214f6a" stroke-width="71"/>
+<path d="M478 413L478 278L334 120" stroke="url(#antibody)" stroke-width="51"/>
+<path d="M478 278L621 120" stroke="url(#antibody)" stroke-width="51"/>
+<path d="M478 414L478 289L392 199M478 289L566 198" stroke="#f0f7fa" stroke-width="11" stroke-opacity=".75"/>
+<path d="M478 413L478 278L334 120M478 278L621 120" stroke="#dceef3" stroke-width="2" stroke-dasharray="8 9" opacity=".82"/>
+</g>
+<g filter="url(#shadow)" fill="#d7bfa1" stroke="#f9e0bc" stroke-width="2"><circle cx="329" cy="111" r="29"/><circle cx="626" cy="112" r="29"/></g>
+<g fill="#d8b9ab" opacity=".95"><circle cx="268" cy="85" r="14"/><circle cx="274" cy="127" r="8"/><circle cx="683" cy="77" r="15"/><circle cx="690" cy="129" r="9"/></g>
+<polyline points="237,84 280,85 322,104" stroke="#a3bccc" stroke-width="1.5" fill="none" stroke-opacity=".8"/><text x="44" y="85" text-anchor="start" fill="#e9f2f6" font-family="Arial,sans-serif" font-size="21" font-weight="500">Antigen-binding tip</text>
+<polyline points="691,200 649,209 594,180" stroke="#a3bccc" stroke-width="1.5" fill="none" stroke-opacity=".8"/><text x="699" y="197" text-anchor="start" fill="#e9f2f6" font-family="Arial,sans-serif" font-size="21" font-weight="500">Second Fab arm</text>
+<polyline points="230,337 354,337 477,280" stroke="#a3bccc" stroke-width="1.5" fill="none" stroke-opacity=".8"/><text x="58" y="343" text-anchor="start" fill="#e9f2f6" font-family="Arial,sans-serif" font-size="21" font-weight="500">Flexible hinge</text>
+<polyline points="707,420 618,416 500,404" stroke="#a3bccc" stroke-width="1.5" fill="none" stroke-opacity=".8"/><text x="724" y="430" text-anchor="start" fill="#e9f2f6" font-family="Arial,sans-serif" font-size="21" font-weight="500">Fc region</text>
+<text x="479" y="480" fill="#bbd1df" font-family="Arial" font-size="16" text-anchor="middle">Schematic molecular architecture · not an oral absorption model</text>
+</svg><figcaption>Simplified antibody with two antigen-binding tips, hinge and Fc stem.</figcaption></figure><div class="o-panelcopy"><div class="eyebrow">ANATOMY / 02</div><h3>Immunoglobulin G</h3><p>IgG is a Y-shaped antibody whose Fab regions recognise antigens. The Fc stem can engage components of the immune system in appropriate physiological settings.</p><div class="o-row"><b>60% specification</b><span>The bovine colostrum component is specified at approximately 60% IgG by weight, not 60% of the finished sachet.</span></div><div class="o-row"><b>Oral consumption</b><span>In adults, ingested bovine IgG is mainly investigated for potential local effects within the digestive tract.</span></div><div class="o-evidence">The known biological action of antibodies does not by itself prove that this supplement prevents illness or creates systemic immunity.</div></div></div></article>
 <article class="o-panel" role="tabpanel" id="panel-colostrum" aria-labelledby="tab-colostrum" hidden><div class="o-panelgrid">
-<figure class="o-diagram"><svg viewBox="0 0 580 355" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Scientific schematic illustration" style="max-height:370px"><rect x="18" y="27" width="544" height="296" rx="8" fill="#102b41" stroke="#395b70"/><g font-family="Arial,sans-serif" fill="#e1edf5" font-size="13">
-<circle cx="286" cy="173" r="124" fill="#254359" stroke="#729bb4" stroke-width="2"/>
-<circle cx="286" cy="173" r="97" fill="none" stroke="#88a7ba" stroke-dasharray="4 8"/>
-<g stroke="#d6e8f0" stroke-width="11" stroke-linecap="round" fill="none"><path d="M260 199L237 159M260 199L286 159M375 152L363 129M375 152L387 129M198 158L188 143M198 158L208 143"/></g>
-<g fill="#a9c4d5"><circle cx="233" cy="230" r="17"/><circle cx="331" cy="240" r="13"/><circle cx="308" cy="110" r="11"/><circle cx="223" cy="106" r="9"/></g>
-<g fill="#b4a188"><circle cx="202" cy="200" r="7"/><circle cx="337" cy="182" r="8"/><circle cx="267" cy="105" r="7"/></g>
-<g stroke="#d0e2ee" stroke-width="1.3"><path d="M262 197L362 71H541M233 230L137 276H43M339 183L415 272H543"/></g>
-<text x="401" y="61">Immunoglobulins</text><text x="44" y="265">Other proteins</text><text x="433" y="263">Natural factors</text>
-<text x="290" y="308" font-size="11" fill="#b3cada" text-anchor="middle">Conceptual map: not to scale</text></g></svg><figcaption>Conceptual constituent map; not a quantitative ingredient composition chart.</figcaption></figure><div class="o-panelcopy"><div class="eyebrow">ANATOMY / 03</div><h3>Inside colostrum</h3><p>Colostrum is the first secretion produced by mammals after birth. Bovine colostrum contains immunoglobulins, proteins and other naturally occurring constituents.</p><div class="o-row"><b>Standardised IgG</b><span>An ingredient specification helps define antibody content; batch testing is required to confirm actual concentration.</span></div><div class="o-row"><b>Not ordinary milk powder</b><span>Its natural composition differs from mature milk and varies by source, collection and processing.</span></div><div class="o-evidence">Human supplement claims cannot be inferred from colostrum's role in newborn calves, and the exact finished formula has not been clinically tested here.</div></div></div></article>
+<figure class="o-diagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" role="img" aria-label="Scientific styled cross-section of colostrum components including immunoglobulin-shaped structures, proteins and fat globules." style="width:100%;height:auto;display:block">
+<defs>
+<linearGradient id="bgx" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#16364d"/><stop offset="1" stop-color="#091a2b"/></linearGradient>
+<linearGradient id="epith" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#81485b"/><stop offset=".22" stop-color="#d37c87"/><stop offset=".52" stop-color="#f2abb0"/><stop offset=".8" stop-color="#bd6278"/><stop offset="1" stop-color="#874b61"/></linearGradient>
+<linearGradient id="villus" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#f7bdba"/><stop offset=".45" stop-color="#d48491"/><stop offset=".9" stop-color="#79495e"/></linearGradient>
+<linearGradient id="antibody" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#eff8fb"/><stop offset=".4" stop-color="#8dc4d7"/><stop offset="1" stop-color="#38738d"/></linearGradient>
+<radialGradient id="warm" cx=".3" cy=".24"><stop stop-color="#fce2a2"/><stop offset=".6" stop-color="#c49e72"/><stop offset="1" stop-color="#705842"/></radialGradient>
+<radialGradient id="sphere" cx=".34" cy=".25"><stop stop-color="#f6ecdd"/><stop offset=".42" stop-color="#bbcfd7"/><stop offset="1" stop-color="#577e95"/></radialGradient>
+<linearGradient id="glass" x1="0" x2="1"><stop stop-color="#a8bed0" stop-opacity=".01"/><stop offset=".5" stop-color="#c5d9e4" stop-opacity=".12"/><stop offset="1" stop-color="#a8bed0" stop-opacity=".01"/></linearGradient>
+<filter id="shadow"><feDropShadow dx="0" dy="12" stdDeviation="11" flood-color="#00111d" flood-opacity=".64"/></filter>
+</defs>
+<rect width="960" height="520" fill="url(#bgx)"/>
+<g stroke="#7796aa" stroke-opacity=".08" stroke-width="1"><path d="M0 0V520"/><path d="M40 0V520"/><path d="M80 0V520"/><path d="M120 0V520"/><path d="M160 0V520"/><path d="M200 0V520"/><path d="M240 0V520"/><path d="M280 0V520"/><path d="M320 0V520"/><path d="M360 0V520"/><path d="M400 0V520"/><path d="M440 0V520"/><path d="M480 0V520"/><path d="M520 0V520"/><path d="M560 0V520"/><path d="M600 0V520"/><path d="M640 0V520"/><path d="M680 0V520"/><path d="M720 0V520"/><path d="M760 0V520"/><path d="M800 0V520"/><path d="M840 0V520"/><path d="M880 0V520"/><path d="M920 0V520"/><path d="M0 0H960"/><path d="M0 40H960"/><path d="M0 80H960"/><path d="M0 120H960"/><path d="M0 160H960"/><path d="M0 200H960"/><path d="M0 240H960"/><path d="M0 280H960"/><path d="M0 320H960"/><path d="M0 360H960"/><path d="M0 400H960"/><path d="M0 440H960"/><path d="M0 480H960"/></g>
+<text x="50" y="48" fill="#cce0eb" font-family="Arial" font-size="16" letter-spacing="3">BOVINE COLOSTRUM / NATURAL BIOCHEMICAL MATRIX</text>
+<ellipse cx="492" cy="278" rx="265" ry="204" fill="#263c49" stroke="#afbbb0" stroke-opacity=".34" stroke-width="4"/>
+<ellipse cx="488" cy="274" rx="235" ry="178" fill="url(#warm)" opacity=".75" filter="url(#shadow)"/>
+<ellipse cx="488" cy="274" rx="214" ry="160" fill="#f1d6aa" fill-opacity=".18" stroke="#d5be9e" stroke-opacity=".47"/>
+<circle cx="534.0" cy="275.0" r="6" fill="url(#sphere)" stroke="#ead8c1" stroke-width="1" opacity=".82"/><circle cx="429.0" cy="315.5" r="11" fill="#edd2b0" stroke="#ead8c1" stroke-width="1" opacity=".82"/><circle cx="498.0" cy="189.8" r="16" fill="#edd2b0" stroke="#ead8c1" stroke-width="1" opacity=".82"/><circle cx="578.1" cy="363.1" r="21" fill="#edd2b0" stroke="#ead8c1" stroke-width="1" opacity=".82"/><circle cx="308.8" cy="251.2" r="6" fill="url(#sphere)" stroke="#ead8c1" stroke-width="1" opacity=".82"/><circle cx="526.8" cy="256.5" r="11" fill="#edd2b0" stroke="#ead8c1" stroke-width="1" opacity=".82"/><circle cx="467.2" cy="332.9" r="16" fill="#edd2b0" stroke="#ead8c1" stroke-width="1" opacity=".82"/><circle cx="435.5" cy="199.1" r="21" fill="#edd2b0" stroke="#ead8c1" stroke-width="1" opacity=".82"/><circle cx="627.0" cy="313.1" r="6" fill="url(#sphere)" stroke="#ead8c1" stroke-width="1" opacity=".82"/><circle cx="319.8" cy="327.1" r="11" fill="#edd2b0" stroke="#ead8c1" stroke-width="1" opacity=".82"/><circle cx="507.5" cy="243.8" r="16" fill="#edd2b0" stroke="#ead8c1" stroke-width="1" opacity=".82"/><circle cx="511.9" cy="332.2" r="21" fill="#edd2b0" stroke="#ead8c1" stroke-width="1" opacity=".82"/><circle cx="389.4" cy="232.1" r="6" fill="url(#sphere)" stroke="#ead8c1" stroke-width="1" opacity=".82"/><circle cx="632.5" cy="251.2" r="11" fill="#edd2b0" stroke="#ead8c1" stroke-width="1" opacity=".82"/><circle cx="383.3" cy="386.7" r="16" fill="#edd2b0" stroke="#ead8c1" stroke-width="1" opacity=".82"/><circle cx="482.1" cy="240.8" r="21" fill="#edd2b0" stroke="#ead8c1" stroke-width="1" opacity=".82"/><circle cx="549.2" cy="313.7" r="6" fill="url(#sphere)" stroke="#ead8c1" stroke-width="1" opacity=".82"/><circle cx="374.1" cy="278.5" r="11" fill="#edd2b0" stroke="#ead8c1" stroke-width="1" opacity=".82"/><circle cx="592.9" cy="196.7" r="16" fill="#edd2b0" stroke="#ead8c1" stroke-width="1" opacity=".82"/><circle cx="479.6" cy="411.4" r="21" fill="#edd2b0" stroke="#ead8c1" stroke-width="1" opacity=".82"/><circle cx="458.5" cy="248.5" r="6" fill="url(#sphere)" stroke="#ead8c1" stroke-width="1" opacity=".82"/><circle cx="567.3" cy="283.0" r="11" fill="#edd2b0" stroke="#ead8c1" stroke-width="1" opacity=".82"/>
+<g filter="url(#shadow)" stroke="#f8f4e4" stroke-width="16" fill="none" stroke-linecap="round">
+<path d="M446 329V273L414 240M446 273L478 239"/>
+<path d="M556 248V192L531 168M556 192L581 166"/>
+<path d="M386 250V211L366 191M386 211L408 188"/>
+</g>
+<g fill="url(#sphere)"><circle cx="556" cy="305" r="34"/><circle cx="420" cy="161" r="25"/><circle cx="598" cy="363" r="24"/></g>
+<polyline points="219,128 305,128 408,234" stroke="#a3bccc" stroke-width="1.5" fill="none" stroke-opacity=".8"/><text x="42" y="136" text-anchor="start" fill="#e9f2f6" font-family="Arial,sans-serif" font-size="21" font-weight="500">Immunoglobulins</text>
+<polyline points="223,410 315,367 405,363" stroke="#a3bccc" stroke-width="1.5" fill="none" stroke-opacity=".8"/><text x="42" y="415" text-anchor="start" fill="#e9f2f6" font-family="Arial,sans-serif" font-size="21" font-weight="500">Protein components</text>
+<polyline points="715,125 674,190 568,302" stroke="#a3bccc" stroke-width="1.5" fill="none" stroke-opacity=".8"/><text x="725" y="117" text-anchor="start" fill="#e9f2f6" font-family="Arial,sans-serif" font-size="21" font-weight="500">Natural lipid globules</text>
+<text x="480" y="493" fill="#c2d1db" font-family="Arial" font-size="15" text-anchor="middle">Visual concept: ingredient composition varies by source and processing</text>
+</svg><figcaption>Conceptual constituent map; not a quantitative ingredient composition chart.</figcaption></figure><div class="o-panelcopy"><div class="eyebrow">ANATOMY / 03</div><h3>Inside colostrum</h3><p>Colostrum is the first secretion produced by mammals after birth. Bovine colostrum contains immunoglobulins, proteins and other naturally occurring constituents.</p><div class="o-row"><b>Standardised IgG</b><span>An ingredient specification helps define antibody content; batch testing is required to confirm actual concentration.</span></div><div class="o-row"><b>Not ordinary milk powder</b><span>Its natural composition differs from mature milk and varies by source, collection and processing.</span></div><div class="o-evidence">Human supplement claims cannot be inferred from colostrum's role in newborn calves, and the exact finished formula has not been clinically tested here.</div></div></div></article>
 <article class="o-panel" role="tabpanel" id="panel-manuka" aria-labelledby="tab-manuka" hidden><div class="o-panelgrid">
-<figure class="o-diagram"><svg viewBox="0 0 580 355" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Scientific schematic illustration" style="max-height:370px"><rect x="18" y="27" width="544" height="296" rx="8" fill="#102b41" stroke="#395b70"/><g font-family="Arial,sans-serif" fill="#e1edf5" font-size="13">
-<g stroke="#e4eef5" stroke-width="3"><path d="M155 178H230M293 178H369M261 163V115M270 163V115"/></g>
-<g fill="#eaf3f9" font-size="35" text-anchor="middle"><text x="116" y="189">CH₃</text><text x="266" y="189">C</text><text x="413" y="189">CHO</text><text x="266" y="106">O</text></g>
-<text x="43" y="69" font-size="11" letter-spacing="2">METHYLGLYOXAL / MGO</text>
-<text x="43" y="263" font-size="18">CH₃—CO—CHO</text>
-<text x="43" y="288" font-size="12" fill="#a8c4d5">MGO grade: mg methylglyoxal per kg honey</text></g></svg><figcaption>Methylglyoxal structure and grading context. Schematic, not a dosage instruction.</figcaption></figure><div class="o-panelcopy"><div class="eyebrow">ANATOMY / 04</div><h3>Manuka chemistry</h3><p>Methylglyoxal (MGO) is a measurable chemical constituent used to grade Manuka honey. It is not a dose of the finished product.</p><div class="o-row"><b>550 MGO means</b><span>A honey grade corresponding to approximately 550 mg methylglyoxal per kilogram of honey, subject to certification.</span></div><div class="o-row"><b>Per sachet</b><span>Each sachet includes 5 g of the specified Manuka honey. It does not contain 550 mg of MGO.</span></div><div class="o-evidence">Laboratory antimicrobial activity and medical-grade topical honey evidence are not proof of therapeutic benefit from consuming this supplement.</div></div></div></article>
+<figure class="o-diagram"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" role="img" aria-label="Scientific methylglyoxal structure using ball-and-stick model with carbon and oxygen bonds, set against subdued Manuka honeycomb motifs." style="width:100%;height:auto;display:block">
+<defs>
+<linearGradient id="bgx" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#16364d"/><stop offset="1" stop-color="#091a2b"/></linearGradient>
+<linearGradient id="epith" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#81485b"/><stop offset=".22" stop-color="#d37c87"/><stop offset=".52" stop-color="#f2abb0"/><stop offset=".8" stop-color="#bd6278"/><stop offset="1" stop-color="#874b61"/></linearGradient>
+<linearGradient id="villus" x1="0" y1="0" x2=".9" y2="1"><stop stop-color="#f7bdba"/><stop offset=".45" stop-color="#d48491"/><stop offset=".9" stop-color="#79495e"/></linearGradient>
+<linearGradient id="antibody" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#eff8fb"/><stop offset=".4" stop-color="#8dc4d7"/><stop offset="1" stop-color="#38738d"/></linearGradient>
+<radialGradient id="warm" cx=".3" cy=".24"><stop stop-color="#fce2a2"/><stop offset=".6" stop-color="#c49e72"/><stop offset="1" stop-color="#705842"/></radialGradient>
+<radialGradient id="sphere" cx=".34" cy=".25"><stop stop-color="#f6ecdd"/><stop offset=".42" stop-color="#bbcfd7"/><stop offset="1" stop-color="#577e95"/></radialGradient>
+<linearGradient id="glass" x1="0" x2="1"><stop stop-color="#a8bed0" stop-opacity=".01"/><stop offset=".5" stop-color="#c5d9e4" stop-opacity=".12"/><stop offset="1" stop-color="#a8bed0" stop-opacity=".01"/></linearGradient>
+<filter id="shadow"><feDropShadow dx="0" dy="12" stdDeviation="11" flood-color="#00111d" flood-opacity=".64"/></filter>
+</defs>
+<rect width="960" height="520" fill="url(#bgx)"/>
+<g stroke="#7796aa" stroke-opacity=".08" stroke-width="1"><path d="M0 0V520"/><path d="M40 0V520"/><path d="M80 0V520"/><path d="M120 0V520"/><path d="M160 0V520"/><path d="M200 0V520"/><path d="M240 0V520"/><path d="M280 0V520"/><path d="M320 0V520"/><path d="M360 0V520"/><path d="M400 0V520"/><path d="M440 0V520"/><path d="M480 0V520"/><path d="M520 0V520"/><path d="M560 0V520"/><path d="M600 0V520"/><path d="M640 0V520"/><path d="M680 0V520"/><path d="M720 0V520"/><path d="M760 0V520"/><path d="M800 0V520"/><path d="M840 0V520"/><path d="M880 0V520"/><path d="M920 0V520"/><path d="M0 0H960"/><path d="M0 40H960"/><path d="M0 80H960"/><path d="M0 120H960"/><path d="M0 160H960"/><path d="M0 200H960"/><path d="M0 240H960"/><path d="M0 280H960"/><path d="M0 320H960"/><path d="M0 360H960"/><path d="M0 400H960"/><path d="M0 440H960"/><path d="M0 480H960"/></g>
+<text x="49" y="48" fill="#cce0eb" font-family="Arial" font-size="16" letter-spacing="3">MANUKA HONEY / METHYLGLYOXAL MARKER</text>
+<g stroke="#caad79" stroke-width="3" fill="#b38e4f" fill-opacity=".07" opacity=".5"><path d="M650 56l22 13v26l-22 13-22-13v-26Z"/><path d="M726 56l22 13v26l-22 13-22-13v-26Z"/><path d="M802 56l22 13v26l-22 13-22-13v-26Z"/><path d="M878 56l22 13v26l-22 13-22-13v-26Z"/><path d="M650 123l22 13v26l-22 13-22-13v-26Z"/><path d="M726 123l22 13v26l-22 13-22-13v-26Z"/><path d="M802 123l22 13v26l-22 13-22-13v-26Z"/><path d="M878 123l22 13v26l-22 13-22-13v-26Z"/><path d="M650 190l22 13v26l-22 13-22-13v-26Z"/><path d="M726 190l22 13v26l-22 13-22-13v-26Z"/><path d="M802 190l22 13v26l-22 13-22-13v-26Z"/><path d="M878 190l22 13v26l-22 13-22-13v-26Z"/></g>
+<g stroke="#dbeaf1" stroke-width="17" stroke-linecap="round" filter="url(#shadow)">
+<path d="M267 275L432 257"/><path d="M454 257L604 270"/><path d="M448 232L453 137"/><path d="M468 233L473 138"/><path d="M614 242L638 154"/><path d="M633 250L655 161"/>
+</g>
+<g filter="url(#shadow)">
+<circle cx="252" cy="277" r="58" fill="url(#sphere)" stroke="#d6e8ee" stroke-width="3"/>
+<circle cx="449" cy="259" r="57" fill="url(#sphere)" stroke="#d6e8ee" stroke-width="3"/>
+<circle cx="620" cy="269" r="58" fill="url(#sphere)" stroke="#d6e8ee" stroke-width="3"/>
+<circle cx="462" cy="121" r="47" fill="#cc5f57" stroke="#f5a99c" stroke-width="3"/>
+<circle cx="645" cy="145" r="47" fill="#cc5f57" stroke="#f5a99c" stroke-width="3"/>
+<circle cx="166" cy="211" r="27" fill="#c2d9e7"/><circle cx="181" cy="341" r="25" fill="#c2d9e7"/><circle cx="266" cy="365" r="23" fill="#c2d9e7"/>
+</g>
+<g fill="#091d2c" font-family="Arial" font-size="23" font-weight="700" text-anchor="middle"><text x="252" y="283">C</text><text x="449" y="265">C</text><text x="620" y="275">C</text><text x="462" y="128">O</text><text x="645" y="152">O</text></g>
+<polyline points="225,88 251,200" stroke="#a3bccc" stroke-width="1.5" fill="none" stroke-opacity=".8"/><text x="63" y="82" text-anchor="start" fill="#e9f2f6" font-family="Arial,sans-serif" font-size="21" font-weight="500">Carbon chain</text>
+<polyline points="721,102 689,124" stroke="#a3bccc" stroke-width="1.5" fill="none" stroke-opacity=".8"/><text x="734" y="97" text-anchor="start" fill="#e9f2f6" font-family="Arial,sans-serif" font-size="21" font-weight="500">Oxygen atoms</text>
+<text x="480" y="457" text-anchor="middle" fill="#ecf2f6" font-family="Arial" font-size="26">CH₃ — CO — CHO</text>
+<text x="480" y="488" text-anchor="middle" fill="#b2c8d6" font-family="Arial" font-size="16">550 MGO describes a honey concentration grade · not 550 mg per sachet</text>
+</svg><figcaption>Methylglyoxal structure and grading context. Schematic, not a dosage instruction.</figcaption></figure><div class="o-panelcopy"><div class="eyebrow">ANATOMY / 04</div><h3>Manuka chemistry</h3><p>Methylglyoxal (MGO) is a measurable chemical constituent used to grade Manuka honey. It is not a dose of the finished product.</p><div class="o-row"><b>550 MGO means</b><span>A honey grade corresponding to approximately 550 mg methylglyoxal per kilogram of honey, subject to certification.</span></div><div class="o-row"><b>Per sachet</b><span>Each sachet includes 5 g of the specified Manuka honey. It does not contain 550 mg of MGO.</span></div><div class="o-evidence">Laboratory antimicrobial activity and medical-grade topical honey evidence are not proof of therapeutic benefit from consuming this supplement.</div></div></div></article>
 </div></section>
 <section class="o-deeper" id="research"><div class="o-wrap"><div class="eyebrow">04 / EXPLORE DEEPER</div><h2 class="o-headline">Evidence over exaggeration.</h2><p class="o-copy">Ingredient-level research is informative, but individual study results should not be treated as proof that the finished IGG-1 product produces a given clinical outcome.</p>
 <div class="o-researchgrid"><div class="o-researchcard"><div class="eyebrow">RESEARCH / GUT</div><h3>Gut barrier</h3><p>Explore clinical research on colostrum and intestinal permeability.</p><a href="https://pubmed.ncbi.nlm.nih.gov/?term=bovine+colostrum+intestinal+permeability+randomized+trial" target="_blank" rel="noopener noreferrer">Read studies on PubMed</a></div>
