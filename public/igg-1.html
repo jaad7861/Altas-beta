@@ -187,16 +187,33 @@ body{background:var(--o-bg)} .brandmark{display:none} .brand{font-family:Arial,s
 .o-medical-corner{display:inline-block;position:absolute;top:13px;left:13px;padding:7px 9px;background:rgba(5,15,28,.78);color:#e8f4fa;font-size:9px;letter-spacing:.19em;font-weight:650;text-transform:uppercase;border:1px solid rgba(195,225,238,.2)}
 .o-diagram figcaption{padding:15px 17px;font-size:12px;line-height:1.55;color:#b7cad8}
 @media(max-width:700px){.o-medical-corner{top:9px;left:9px;padding:6px 8px;font-size:8px}.o-diagram figcaption{padding:12px;font-size:11px}}
+</style><style id="igg-anatomy-deep-dive">
+/* The scientific atlas stays behind an intentional, accessible Dive Deeper tab. */
+.o-anatomy-disclosure{margin-top:26px;border:1px solid #536f84;border-radius:11px;overflow:hidden;background:linear-gradient(132deg,#132d43,#081a2a)}
+.o-anatomy-disclosure>summary{list-style:none;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px 24px;align-items:center;padding:26px 29px;cursor:pointer}
+.o-anatomy-disclosure>summary::-webkit-details-marker{display:none}
+.o-anatomy-disclosure>summary:focus-visible{outline:3px solid #cfe5f2;outline-offset:-3px}
+.o-deep-label{grid-column:1;color:#a9c7db;letter-spacing:.2em;font-size:10px;font-weight:700;text-transform:uppercase}
+.o-deep-title{grid-column:1;display:block;font-size:clamp(26px,3vw,38px);line-height:1.17;color:#fff;letter-spacing:-.035em;font-weight:560}
+.o-deep-description{grid-column:1;color:#b7cbd9;font-size:13px;line-height:1.6;max-width:680px}
+.o-deep-action{grid-column:2;grid-row:1/span 3;display:inline-flex;align-items:center;justify-content:center;gap:14px;border:1px solid #acc6d6;color:#eff7fc;border-radius:4px;padding:14px 17px;letter-spacing:.1em;font-size:10px;font-weight:700;white-space:nowrap;text-transform:uppercase;transition:background .2s}
+.o-deep-action::after{content:"+";font-size:22px;line-height:10px;letter-spacing:0;font-weight:400}
+.o-anatomy-disclosure[open] .o-deep-action::after{content:"−"}
+.o-anatomy-disclosure>summary:hover .o-deep-action{background:#304e63}
+.o-anatomy-content{padding:3px 26px 30px;border-top:1px solid rgba(192,218,234,.23)}
+.o-anatomy-content .o-tabs.atlas-shared-tabs{margin-top:22px}
+@media(max-width:700px){.o-anatomy-disclosure>summary{grid-template-columns:1fr;padding:20px;gap:10px}.o-deep-action{grid-column:1;grid-row:auto;justify-self:start;margin-top:8px}.o-anatomy-content{padding:0 14px 22px}.o-deep-title{font-size:27px}}
+@media(prefers-reduced-motion:reduce){.o-deep-action{transition:none}}
 </style><link rel="stylesheet" href="/assets/atlas-anatomy-shared.css"></head><body><div class="noticetop">DESIGN REVIEW ONLY · NO PAYMENTS OR ORDERS CAN BE TAKEN ON THIS PREVIEW</div><header><div class="bar"><a class="brand" href="/"><span class="brandmark">A</span>ATLAS INFUSIONS</a><nav class="topnav"><a href="/#range">Shop</a><a href="/#approach">The Atlas approach</a><a href="/#science">Learn</a><a href="/#house">House of Atlas</a><a href="/help.html">Help</a></nav><details class="navmobile"><summary>MENU</summary><nav><a href="/#range">Shop</a><a href="/#approach">The Atlas approach</a><a href="/#science">Learn</a><a href="/#house">House of Atlas</a><a href="/help.html">Help</a></nav></details><span class="preview">Private design preview</span></div></header>
 <main class="origin-main">
 <section class="productHero" id="product"><div class="o-wrap">
 <figure class="o-pouch"><img src="https://cdn.shopify.com/s/files/1/0981/8518/3614/files/Square_11_1.png?v=1769494561" width="1080" height="1080" alt="Atlas Infusions IGG-1 silver product pouch, photograph from the official Atlas shop" fetchpriority="high"></figure>
 <div><div class="eyebrow">ATLAS INFUSIONS / IGG-1 ORIGINS</div><h1 class="o-name">IGG-1<span>ORIGINS</span></h1><p class="o-statement">The most powerful ingredients never change.</p>
 <p class="o-copy">Colostrum and Manuka honey. Two selected ingredients, measured in individual sachets. From the history of human physical demands to the biology beneath them.</p>
-<div class="o-buttons"><a class="o-button" href="#formula">Discover the formula</a><a class="o-button ghost" href="#anatomy">Atlas Anatomy</a></div>
+<div class="o-buttons"><a class="o-button" href="#formula">Discover the formula</a><a class="o-button ghost" href="#anatomy">Dive deeper</a></div>
 <div class="o-kpis"><div><b>15</b><span>Individual sachets</span></div><div><b>60% IgG</b><span>Colostrum specification</span></div><div><b>550 MGO</b><span>Manuka honey grade</span></div></div>
 </div></div></section>
-<nav class="atlas-product-nav" aria-label="IGG-1 product sections"><strong>Explore IGG-1</strong><div><a href="#formula">Formula</a><a href="#origins">Origins</a><a href="#anatomy">Atlas Anatomy</a><a href="#research">Research</a></div></nav>
+<nav class="atlas-product-nav" aria-label="IGG-1 product sections"><strong>Explore IGG-1</strong><div><a href="#formula">Formula</a><a href="#origins">Origins</a><a href="#anatomy">Dive deeper</a><a href="#research">Research</a></div></nav>
 <section class="o-formula" id="formula"><div class="o-wrap o-formgrid">
 <div><div class="eyebrow">01 / THE FORMULA</div><h2 class="o-headline">Two ingredients.<br>One sachet.</h2><p class="o-copy">IGG-1 combines a concentrated bovine colostrum ingredient with high-MGO Manuka honey in a convenient 10 g sachet. Ingredient specifications describe the formula, not guaranteed clinical outcomes.</p></div>
 <div class="o-facts"><div><b>Each sachet</b><span>10 g total</span></div><div><b>Bovine colostrum</b><span>5 g; approximately 60% IgG specification</span></div><div><b>Manuka honey</b><span>5 g; 550 MGO grade</span></div><div><b>Pack contents</b><span>15 sachets; 150 g nominal total</span></div><div><b>Allergen</b><span>Milk-derived colostrum. Check final packaging for full warnings and directions.</span></div></div>
@@ -219,7 +236,10 @@ body{background:var(--o-bg)} .brandmark{display:none} .brand{font-family:Arial,s
   </div>
 </section>
 <section class="o-anatomy" id="anatomy"><div class="o-wrap">
-<div class="eyebrow">03 / ATLAS ANATOMY</div><h2 class="o-headline">Explore the anatomy.</h2><p class="o-copy">Choose a biological system. Each tab opens a dedicated anatomical or chemical illustration, explanation and evidence note.</p>
+<div class="eyebrow">03 / THE DEEP DIVE</div><h2 class="o-headline">Go beneath the surface.</h2><p class="o-copy">The ingredients are only the beginning. Open Atlas Anatomy to explore the biological structures and chemistry behind IGG-1.</p>
+<details class="o-anatomy-disclosure" id="igg-anatomy-disclosure">
+<summary><span class="o-deep-label">ATLAS ANATOMY / INTERACTIVE</span><span class="o-deep-title">Explore the anatomy</span><span class="o-deep-description">Four scientific views: gut lining, IgG antibodies, colostrum and Manuka chemistry.</span><span class="o-deep-action">Dive deeper</span></summary>
+<div class="o-anatomy-content">
 <div class="o-tabs atlas-shared-tabs" role="tablist" aria-label="Interactive IGG-1 anatomy">
 <button class="o-tab atlas-shared-tab" id="tab-gut" role="tab" aria-controls="panel-gut" aria-selected="true" tabindex="0" data-tab="gut"><span>01 / BARRIER</span>Gut lining</button>
 <button class="o-tab atlas-shared-tab" id="tab-igg" role="tab" aria-controls="panel-igg" aria-selected="false" tabindex="-1" data-tab="igg"><span>02 / IMMUNOLOGY</span>IgG antibody</button>
@@ -234,8 +254,8 @@ body{background:var(--o-bg)} .brandmark{display:none} .brand{font-family:Arial,s
 <figure class="o-diagram"><div class="o-medical-art o-medical-colostrum" role="img" aria-label="Molecular scientific illustration of bovine colostrum components and antibodies"><span class="o-medical-corner" aria-hidden="true">COLOSTRUM</span></div><figcaption>Illustration of antibodies and other natural constituents. Not a quantitative colostrum analysis.</figcaption></figure><div class="o-panelcopy"><div class="eyebrow">ANATOMY / 03</div><h3>Inside colostrum</h3><p>Colostrum is the first secretion produced by mammals after birth. Bovine colostrum contains immunoglobulins, proteins and other naturally occurring constituents.</p><div class="o-row"><b>Standardised IgG</b><span>An ingredient specification helps define antibody content; batch testing is required to confirm actual concentration.</span></div><div class="o-row"><b>Not ordinary milk powder</b><span>Its natural composition differs from mature milk and varies by source, collection and processing.</span></div><div class="o-evidence">Human supplement claims cannot be inferred from colostrum's role in newborn calves, and the exact finished formula has not been clinically tested here.</div></div></div></article>
 <article class="o-panel" role="tabpanel" id="panel-manuka" aria-labelledby="tab-manuka" hidden><div class="o-panelgrid">
 <figure class="o-diagram"><div class="o-medical-art o-medical-manuka" role="img" aria-label="Methylglyoxal molecular ball-and-stick rendering against subtle amber honeycomb forms"><span class="o-medical-corner" aria-hidden="true">MANUKA CHEMISTRY</span></div><figcaption>Methylglyoxal molecule illustrated in a Manuka context. MGO grading is not a medical outcome claim.</figcaption></figure><div class="o-panelcopy"><div class="eyebrow">ANATOMY / 04</div><h3>Manuka chemistry</h3><p>Methylglyoxal (MGO) is a measurable chemical constituent used to grade Manuka honey. It is not a dose of the finished product.</p><div class="o-row"><b>550 MGO means</b><span>A honey grade corresponding to approximately 550 mg methylglyoxal per kilogram of honey, subject to certification.</span></div><div class="o-row"><b>Per sachet</b><span>Each sachet includes 5 g of the specified Manuka honey. It does not contain 550 mg of MGO.</span></div><div class="o-evidence">Laboratory antimicrobial activity and medical-grade topical honey evidence are not proof of therapeutic benefit from consuming this supplement.</div></div></div></article>
-</div></section>
-<section class="o-deeper" id="research"><div class="o-wrap"><div class="eyebrow">04 / EXPLORE DEEPER</div><h2 class="o-headline">Evidence over exaggeration.</h2><p class="o-copy">Ingredient-level research is informative, but individual study results should not be treated as proof that the finished IGG-1 product produces a given clinical outcome.</p>
+</div></details></div></section>
+<section class="o-deeper" id="research"><div class="o-wrap"><div class="eyebrow">04 / THE RESEARCH</div><h2 class="o-headline">Evidence over exaggeration.</h2><p class="o-copy">Ingredient-level research is informative, but individual study results should not be treated as proof that the finished IGG-1 product produces a given clinical outcome.</p>
 <div class="o-researchgrid"><div class="o-researchcard"><div class="eyebrow">RESEARCH / GUT</div><h3>Gut barrier</h3><p>Explore clinical research on colostrum and intestinal permeability.</p><a href="https://pubmed.ncbi.nlm.nih.gov/?term=bovine+colostrum+intestinal+permeability+randomized+trial" target="_blank" rel="noopener noreferrer">Read studies on PubMed</a></div>
 <div class="o-researchcard"><div class="eyebrow">RESEARCH / IgG</div><h3>Antibody biology</h3><p>Review studies of orally consumed bovine immunoglobulin.</p><a href="https://pubmed.ncbi.nlm.nih.gov/?term=oral+bovine+immunoglobulin+G+review" target="_blank" rel="noopener noreferrer">Read studies on PubMed</a></div>
 <div class="o-researchcard"><div class="eyebrow">RESEARCH / MGO</div><h3>Manuka chemistry</h3><p>Review the meaning and measurement of MGO in Manuka honey.</p><a href="https://pubmed.ncbi.nlm.nih.gov/?term=manuka+honey+methylglyoxal+review" target="_blank" rel="noopener noreferrer">Read studies on PubMed</a></div></div>
@@ -249,5 +269,10 @@ tabs.forEach(function(t){var active=t===current;t.setAttribute('aria-selected',a
 panels.forEach(function(p){p.hidden=p.id!=='panel-'+name});if(focus)current.focus()}
 tabs.forEach(function(t,i){t.addEventListener('click',function(){setTab(t.dataset.tab,false)});t.addEventListener('keydown',function(e){var n=i;if(e.key==='ArrowRight')n=(i+1)%tabs.length;else if(e.key==='ArrowLeft')n=(i+tabs.length-1)%tabs.length;else if(e.key==='Home')n=0;else if(e.key==='End')n=tabs.length-1;else return;e.preventDefault();setTab(tabs[n].dataset.tab,true)})});
 document.querySelectorAll('[data-jump-tab]').forEach(function(link){link.addEventListener('click',function(){setTab(link.dataset.jumpTab,false)})});
+var anatomyGate=document.getElementById('igg-anatomy-disclosure');
+function openAnatomy(){if(anatomyGate)anatomyGate.open=true}
+document.querySelectorAll('a[href="#anatomy"]').forEach(function(link){link.addEventListener('click',openAnatomy)});
+if(window.location.hash==='#anatomy')openAnatomy();
+window.addEventListener('hashchange',function(){if(window.location.hash==='#anatomy')openAnatomy()});
 })();
 </script></body></html>
