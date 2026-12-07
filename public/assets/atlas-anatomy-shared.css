@@ -1,0 +1,54 @@
+
+/* ATLAS INFUSIONS - consistent Atlas Anatomy tabs & section navigation - private preview */
+.atlas-product-nav{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;padding:17px max(20px,calc((100vw - 1160px)/2));background:#0c2034;border-block:1px solid #3b536a;color:#d8e8f3;font-family:Inter,Arial,Helvetica,sans-serif}
+.atlas-product-nav strong{font-weight:650;font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:#a7c1d4}
+.atlas-product-nav div{display:flex;align-items:center;flex-wrap:wrap;gap:9px}
+.atlas-product-nav a{padding:10px 13px;display:inline-block;border:1px solid #536e83;color:#dae8f2;text-decoration:none;font-size:11px;letter-spacing:.03em}
+.atlas-product-nav a:hover,.atlas-product-nav a:focus-visible{background:#d7e6ee;color:#081a2b}
+.atlas-explorer{font-family:Inter,Arial,Helvetica,sans-serif;color:#edf4f8;scroll-margin-top:90px;padding-top:29px;border-top:1px solid rgba(203,226,239,.25);margin-top:34px}
+.atlas-explorer *{box-sizing:border-box}
+.atlas-explorer-heading{margin:0 0 28px}
+.atlas-explorer-eyebrow{font-size:11px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;color:#b0c9d9}
+.atlas-explorer-heading h3{font:500 clamp(35px,4.5vw,58px)/1.1 Inter,Arial,Helvetica,sans-serif;letter-spacing:-.045em;color:#f5f9fc;margin:13px 0 14px}
+.atlas-explorer-heading p{font-size:15px;line-height:1.7;color:#b9ccda;max-width:790px;margin:0}
+.atlas-shared-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:7px;margin:27px 0 19px;border:none;padding:0}
+.atlas-shared-tabs .atlas-shared-tab{appearance:none;display:block;min-height:76px;width:100%;padding:16px 14px;text-align:left;cursor:pointer;border:1px solid #486278;border-bottom:3px solid #486278;border-radius:7px 7px 0 0;background:#10263b;color:#d6e5ef;font:600 13px/1.3 Inter,Arial,Helvetica,sans-serif;letter-spacing:0}
+.atlas-shared-tabs .atlas-shared-tab span{display:block;color:#9ab4c6;font-size:10px;letter-spacing:.12em;font-weight:700;margin:0 0 7px}
+.atlas-shared-tabs .atlas-shared-tab[aria-selected="true"]{background:#254259;color:#fff;border-color:#87a9bd;border-bottom-color:#edf4f8}
+.atlas-shared-tabs .atlas-shared-tab[aria-selected="true"] span{color:#d4e6f1}
+.atlas-shared-tabs .atlas-shared-tab:focus-visible{outline:2px solid #f1f8fc;outline-offset:2px}
+.atlas-explorer-panel[hidden]{display:none!important}
+.atlas-explorer-panel{padding:0;margin:0}
+.atlas-explorer-layout{display:grid;grid-template-columns:minmax(0,1.06fr) minmax(0,.94fr);gap:5%;align-items:stretch}
+.atlas-explorer-visual{min-height:315px;position:relative;overflow:hidden;border:1px solid #516f84;border-radius:8px;background:radial-gradient(ellipse at 50% 50%,#2a4a61 0%,#122c41 45%,#061629 100%);display:flex;align-items:center;justify-content:center}
+.atlas-explorer-visual::before{content:"";position:absolute;inset:11%;border:1px solid rgba(187,218,236,.24);border-radius:50%;box-shadow:0 0 0 27px rgba(176,209,225,.03),0 0 0 57px rgba(176,209,225,.025)}
+.atlas-explorer-visual .atlas-visual-number{position:absolute;left:22px;top:19px;color:#bad0dd;font-size:10px;letter-spacing:.17em;z-index:1}
+.atlas-explorer-visual strong{position:relative;font:450 clamp(50px,5.5vw,82px)/1.12 Inter,Arial,Helvetica,sans-serif;color:#e2eff8;text-align:center;text-shadow:0 0 50px rgba(133,190,220,.3);letter-spacing:-.065em;z-index:2}
+.atlas-explorer-copy{padding:6px 0 0}
+.atlas-explorer-copy h4{font:500 clamp(28px,3vw,43px)/1.1 Inter,Arial,Helvetica,sans-serif;letter-spacing:-.04em;color:#f3f8fb;margin:14px 0 18px}
+.atlas-explorer-copy p{font-size:14px;line-height:1.7;color:#b7cbd8;margin:0 0 19px}
+.atlas-explorer-fact{border-top:1px solid rgba(188,214,230,.25);padding:15px 0}
+.atlas-explorer-fact b{display:block;font-size:13px;font-weight:650;color:#e9f2f8;margin-bottom:6px}
+.atlas-explorer-fact span{display:block;font-size:12px;line-height:1.62;color:#b1c7d6}
+.atlas-explorer-copy a{display:inline-block;margin-top:14px;padding:12px 16px;border:1px solid #7e9caf;color:#daeaf4;text-decoration:none;font-size:11px;letter-spacing:.06em}
+.atlas-explorer-copy a:hover{color:#071828;background:#dceaf2}
+.atlas-explorer-deeper{border-top:1px solid rgba(190,214,228,.25);margin:33px 0 24px;padding-top:19px;font-size:12px;color:#adbfcc;letter-spacing:.03em}
+.atlas-explorer-deeper b{font-size:17px;font-weight:600;color:#f1f7fa;display:block;margin-bottom:5px}
+/* IGG-1 uses the identical interactive tab chrome; keep its existing anatomical visuals and text */
+.o-tabs.atlas-shared-tabs{margin-top:33px;margin-bottom:0}
+.o-tabs.atlas-shared-tabs .o-tab.atlas-shared-tab{font-size:13px}
+.o-tabs.atlas-shared-tabs .o-tab.atlas-shared-tab span{font-size:10px}
+@media(max-width:900px){.atlas-product-nav{padding:15px 20px}.atlas-explorer-layout{gap:23px}.atlas-explorer-visual{min-height:260px}}
+@media(max-width:700px){
+.atlas-product-nav{display:block;padding:14px 18px}.atlas-product-nav strong{display:block;margin-bottom:10px}
+.atlas-product-nav div{gap:6px}.atlas-product-nav a{padding:9px 10px;font-size:10px}
+.atlas-shared-tabs{grid-template-columns:repeat(2,minmax(0,1fr));gap:5px;margin:23px 0 17px}
+.atlas-shared-tabs .atlas-shared-tab{min-height:65px;padding:11px 12px;font-size:12px}
+.atlas-shared-tabs .atlas-shared-tab span{font-size:9px;margin-bottom:6px}
+.atlas-explorer-layout{grid-template-columns:1fr;gap:22px}
+.atlas-explorer-visual{min-height:215px}
+.atlas-explorer-visual strong{font-size:clamp(52px,13vw,74px)}
+.atlas-explorer-heading h3{font-size:clamp(34px,9vw,48px)}
+.atlas-explorer-copy h4{font-size:29px}
+}
+@media(prefers-reduced-motion:reduce){.atlas-shared-tabs .atlas-shared-tab{transition:none}}
