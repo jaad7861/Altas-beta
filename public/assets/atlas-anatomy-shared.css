@@ -52,3 +52,57 @@
 .atlas-explorer-copy h4{font-size:29px}
 }
 @media(prefers-reduced-motion:reduce){.atlas-shared-tabs .atlas-shared-tab{transition:none}}
+
+
+/* ATLAS SITE CHROME + EXPLANATORY ANATOMY LABELS / December 2026 */
+/* The collagen chapter retains its dramatic product imagery while using the
+   same Atlas Infusions header, primary navigation and preview status as Home. */
+.atlas-noticetop{background:#121e31;border-bottom:1px solid rgba(200,176,141,.4);text-align:center;padding:9px 18px;font:400 11px/1.5 Arial,Helvetica,sans-serif;letter-spacing:.09em;color:#d8c09c}
+header.atlas-site-header{position:sticky;top:0;z-index:50;background:rgba(7,15,38,.94);backdrop-filter:blur(20px);border-bottom:1px solid rgba(204,223,240,.18);padding:0;min-height:0;display:block}
+header.atlas-site-header .bar{max-width:1350px;margin:0 auto;min-height:76px;padding:0 28px;display:flex;align-items:center;justify-content:initial;gap:24px}
+header.atlas-site-header .brand{font:800 15px/1.3 Arial,Helvetica,sans-serif;display:flex;align-items:center;gap:9px;text-decoration:none;letter-spacing:.23em;color:#f2f5f8;white-space:nowrap}
+header.atlas-site-header .brandmark{display:inline-grid;place-items:center;width:36px;height:36px;border:1px solid #b6c2ce;color:#e5eef5;letter-spacing:0;font-size:17px;clip-path:polygon(15% 0,85% 0,100% 50%,85% 100%,15% 100%,0 50%)}
+header.atlas-site-header nav.topnav{display:flex;align-items:center;gap:25px;margin-left:auto}
+header.atlas-site-header nav.topnav a,header.atlas-site-header .navmobile nav a{font:700 11px/1.4 Arial,Helvetica,sans-serif;letter-spacing:.15em;text-decoration:none;text-transform:uppercase;color:#d5dfe8}
+header.atlas-site-header nav a:hover{color:#fff}
+header.atlas-site-header .navmobile{display:none}
+header.atlas-site-header .preview{display:inline-block;background:transparent;border:1px solid rgba(200,176,141,.5);padding:8px 10px;color:#c8b08d;white-space:nowrap;font:400 10px/1.5 Arial,Helvetica,sans-serif;letter-spacing:.13em;text-transform:uppercase}
+footer.atlas-site-foot{background:#070f26;border-top:1px solid rgba(204,223,240,.18);max-width:1280px;margin:0 auto;padding:44px 30px;display:flex;align-items:flex-end;justify-content:space-between;gap:15px;text-align:left;letter-spacing:normal;font:400 13px/1.65 Arial,Helvetica,sans-serif;color:#f2f5f8}
+footer.atlas-site-foot strong{display:block;color:#f2f5f8;font:700 15px/1.5 Arial,Helvetica,sans-serif;letter-spacing:.2em;margin:0}
+footer.atlas-site-foot p{color:#9fb2c3;font-size:12px;line-height:1.65;letter-spacing:normal;margin:8px 0;max-width:560px}
+footer.atlas-site-foot a{font-size:12px;letter-spacing:normal;color:#a7bdce}
+.atlas-reading-hint{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:15px 0 20px;font-size:12px;line-height:1.5;color:#dbe9f3}
+.atlas-reading-hint b{font-size:10px;letter-spacing:.14em;color:#9ebed5;margin-right:7px}
+.atlas-reading-hint .atlas-arrow{color:#91b9d1}
+.atlas-explorer-visual{isolation:isolate}
+.atlas-explorer-visual strong{transform:translateY(-13px)}
+.atlas-visual-caption{position:absolute;z-index:3;left:12px;right:12px;bottom:12px;background:rgba(3,17,31,.86);border:1px solid rgba(198,226,241,.27);border-radius:5px;padding:10px 12px;color:#d5e6f1;text-align:left;font:400 11px/1.45 Inter,Arial,Helvetica,sans-serif;letter-spacing:normal}
+.atlas-visual-caption b{display:block;margin-bottom:4px;font-size:9px;letter-spacing:.15em;color:#b4d1e3}
+.atlas-meaning-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));margin:15px 0 9px;border:1px solid rgba(175,211,228,.25);border-radius:6px;overflow:hidden;background:#10293c}
+.atlas-meaning-steps>div{padding:12px 10px;border-right:1px solid rgba(175,211,228,.2)}
+.atlas-meaning-steps>div:last-child{border-right:0}
+.atlas-meaning-steps span{display:block;color:#9cc2d9;letter-spacing:.12em;font-size:9px;font-weight:700;margin-bottom:6px}
+.atlas-meaning-steps strong{display:block;color:#e8f2f9;font-weight:500;font-size:11px;line-height:1.45}
+@media(max-width:900px){
+header.atlas-site-header nav.topnav{gap:13px}
+header.atlas-site-header nav.topnav a{font-size:10px;letter-spacing:.08em}
+header.atlas-site-header .preview{font-size:9px}
+}
+@media(max-width:680px){
+header.atlas-site-header .bar{min-height:63px;padding:0 16px;flex-wrap:wrap}
+header.atlas-site-header .brand{font-size:11px;letter-spacing:.13em}
+header.atlas-site-header .brandmark{width:30px;height:30px}
+header.atlas-site-header nav.topnav{display:none}
+header.atlas-site-header .navmobile{display:block;margin-left:auto}
+header.atlas-site-header .navmobile summary{font:700 11px/1.4 Arial,Helvetica,sans-serif;letter-spacing:.12em;cursor:pointer}
+header.atlas-site-header .navmobile nav{display:none;position:absolute;left:0;top:63px;width:100%;padding:22px;flex-direction:column;align-items:flex-start;gap:19px;background:#101b30;border-bottom:1px solid rgba(204,223,240,.18)}
+header.atlas-site-header .navmobile[open] nav{display:flex}
+header.atlas-site-header .preview{display:none}
+footer.atlas-site-foot{padding:25px 18px;display:block}
+.atlas-reading-hint{font-size:11px;gap:6px}
+.atlas-reading-hint b{flex-basis:100%}
+.atlas-meaning-steps{grid-template-columns:1fr}
+.atlas-meaning-steps>div{border-right:0;border-bottom:1px solid rgba(175,211,228,.2);padding:9px 12px}
+.atlas-meaning-steps>div:last-child{border-bottom:0}
+.atlas-explorer-visual{min-height:255px}
+}
